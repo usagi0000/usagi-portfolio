@@ -111,9 +111,21 @@ export default async function GameProjectPage({
           <Link className="button button-soft" href="/#projects">
             ← All projects
           </Link>
-          <Link className="button" href="/#foot">
-            Work with me ✦
-          </Link>
+          <div className="project-footer-actions">
+            {project.url && (
+              <a
+                className="button button-soft"
+                href={project.url}
+                rel="noreferrer"
+                target="_blank"
+              >
+                Visit live site ↗
+              </a>
+            )}
+            <Link className="button" href="/#foot">
+              Work with me ✦
+            </Link>
+          </div>
         </div>
       </main>
       <SiteFooter base="/" />

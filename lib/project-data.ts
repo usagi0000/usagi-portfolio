@@ -1,7 +1,7 @@
 export type GameProject = {
   slug: string; title: string; desc: string; number: string; h1: string;
   sub: string; meta: [string, string];   bullets: string[]; note: string;
-  skills: string[]; focus: string; image?: { src: string; alt: string } };
+  skills: string[]; focus: string; url?: string; image?: { src: string; alt: string } };
 
 export const GAME_PROJECTS: GameProject[] = [
   {
@@ -96,9 +96,25 @@ export const GAME_PROJECTS: GameProject[] = [
     sub: 'Web Design · E-commerce · Front-end',
     note: 'This project shows how I combine creative direction with practical design and development skills — focusing on both the visual result and the experience behind it.',
     focus: 'Web Design · E-commerce · Front-end',
-    meta: ['Freelance Project', 'Bedding & home-textile e-commerce storefront'],
+    meta: ['September 2026', 'Bedding & home-textile e-commerce storefront'],
     bullets: ['Designed and built an e-commerce storefront for Kika Maison, a bedding and home-textile business.', 'Created the product catalogue and shopping experience: collections, product pages, cart, and WhatsApp-based ordering.', 'Designed a responsive, elegant presentation built around the brand’s real product photography.', 'Handled the visual direction, layout, and front-end experience from product discovery to ordering.'],
     skills: ['Web Design', 'E-commerce', 'Next.js', 'TypeScript', 'Responsive UI'],
+    url: 'https://kika-maison.netlify.app/',
     image: { src: '/images/kika.png', alt: 'Kika Maison bedding and home-textile storefront website' },
+  },
+  {
+    slug: 'spoonful',
+    title: 'Spoonful — Sarra',
+    desc: 'Spoonful — recipe-sharing website designed and built with Next.js.',
+    number: 'PROJECT 08',
+    h1: 'Spoonful',
+    sub: 'Web Design · Front-end · Content · Next.js',
+    note: 'Spoonful is a recipe-sharing website I designed and built with Next.js — combining clean recipe pages, category browsing, search, and clear creator credits in one responsive experience.',
+    focus: 'Web Design · Front-end · Content · Next.js',
+    meta: ['Personal Project · December 2026', 'Recipe-sharing website — spoonful9.netlify.app'],
+    bullets: ['Designed and built Spoonful, a responsive recipe website collecting tried-and-true recipes from TikTok, other creators, and my own kitchen.', 'Created the full recipe experience: searchable recipe index, category filters, featured and recent recipes, and individual recipe pages with prep/cook times, ingredients, and step-by-step instructions.', 'Built a credit-first system so every recipe links back to its original creator and source, with a dedicated About & credits page.', 'Developed the site with Next.js and a responsive, food-friendly visual identity, including TikTok video embeds that load on demand.'],
+    skills: ['Next.js', 'TypeScript', 'Web Design', 'UI/UX', 'Responsive UI', 'Content Creation'],
+    url: 'https://spoonful9.netlify.app/',
+    image: { src: '/images/spoonful.png', alt: 'Spoonful recipe-sharing website homepage' },
   },
 ];

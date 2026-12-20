@@ -101,7 +101,7 @@ export function HomeSections() {
 </div>
 </article>
 <article className="experience-card panel">
-<span className="experience-type">Web project</span>
+<span className="experience-type">September 2026</span>
 <div>
 <h3>Kika Maison</h3>
 <p className="experience-role">Web Design &amp; Development</p>
@@ -109,6 +109,20 @@ export function HomeSections() {
 <li>Worked on a web presence project as part of the user&apos;s portfolio of web and design work.</li>
 <li>Applied a combination of visual design and front-end development skills to create a polished digital experience.</li>
 </ul>
+<p className="experience-link"><a href="https://kika-maison.netlify.app/" rel="noreferrer" target="_blank">Visit kika-maison.netlify.app ↗</a></p>
+</div>
+</article>
+<article className="experience-card panel">
+<span className="experience-type">December 2026 · Personal project</span>
+<div>
+<h3>Spoonful</h3>
+<p className="experience-role">Web Developer · UI/UX Designer · Content Creator</p>
+<ul>
+<li>Designed and built Spoonful, a responsive recipe-sharing website featuring recipes from TikTok, other creators, and my own kitchen.</li>
+<li>Created the recipe index, category filters, search, featured and recent sections, and detailed recipe pages with ingredients, steps, and prep/cook times.</li>
+<li>Built a credit-first experience where every recipe links back to its original creator, plus an About &amp; credits page.</li>
+</ul>
+<p className="experience-link"><a href="https://spoonful9.netlify.app/" rel="noreferrer" target="_blank">Visit spoonful9.netlify.app ↗</a></p>
 </div>
 </article>
 </div>
@@ -123,6 +137,7 @@ export function HomeSections() {
 <Link className="project-card" href="/projects/3d-product-work"><span className="project-number">05</span><span className="project-type">3D · Product Visualization</span><h3>3D Product Work</h3><p>3D models and rendered visuals created with Blender to turn product concepts into polished presentation assets.</p><div className="project-tags"><span>Blender</span><span>3D Modeling</span><span>Rendering</span></div></Link>
 <Link className="project-card" href="/projects/pedaludique-storefront"><span className="project-number">06</span><span className="project-type">Web · Shopify · Front-end</span><h3>Pédaludique Storefront</h3><p>A custom Shopify storefront using Dawn, Liquid, metafields, responsive styling, and tailored visual details.</p><div className="project-tags"><span>Shopify</span><span>Liquid</span><span>Front-end</span></div></Link>
 <Link className="project-card" href="/projects/kika-maison"><span className="project-number">07</span><span className="project-type">Web · E-commerce · Front-end</span><h3>Kika Maison</h3><p>An e-commerce storefront for a bedding and home-textile business — product catalogue, shopping experience and WhatsApp ordering.</p><div className="project-tags"><span>Web Design</span><span>E-commerce</span><span>Next.js</span></div></Link>
+<Link className="project-card" href="/projects/spoonful"><span className="project-number">08</span><span className="project-type">Web · Next.js · Recipes</span><h3>Spoonful</h3><p>A recipe-sharing website bringing together recipes from TikTok, other creators, and my own kitchen — with search, categories, and clear creator credits.</p><div className="project-tags"><span>Next.js</span><span>Web Design</span><span>Content</span></div></Link>
 </div></section><section aria-labelledby="languages-title" className="section" id="languages">
 <div className="section-heading">
 <div>
