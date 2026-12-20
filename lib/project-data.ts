@@ -58,6 +58,7 @@ export const GAME_PROJECTS: GameProject[] = [
     meta: ['Personal Creative Project', 'Portfolio / creative brand'],
     bullets: ['Designed and developed my personal creative portfolio around a playful, kawaii-inspired visual identity.', 'Combined web development with digital illustration, traditional painting, 3D work, and visual storytelling.', 'Built interactive details and animations to make the portfolio feel like a creative experience rather than a standard résumé page.', 'Use the portfolio to present both technical work and artistic projects in one cohesive visual world.'],
     skills: ['Web Design', 'Creative Direction', 'Digital Illustration', '3D', 'Front-end'],
+    url: 'https://usagi-art-shop.netlify.app/',
     image: { src: '/images/usagi.png', alt: 'Usagi creative portfolio website' },
   },
   {

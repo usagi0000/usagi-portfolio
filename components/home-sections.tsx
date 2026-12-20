@@ -98,6 +98,7 @@ export function HomeSections() {
 <li>Design portfolio, shop, and social-media visuals with a playful kawaii-inspired aesthetic.</li>
 <li>Combine illustration and web skills to build cohesive visual identities and interactive creative experiences.</li>
 </ul>
+<p className="experience-link"><a href="https://usagi-art-shop.netlify.app/" rel="noreferrer" target="_blank">Visit usagi-art-shop.netlify.app ↗</a></p>
 </div>
 </article>
 <article className="experience-card panel">
