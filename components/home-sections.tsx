@@ -147,7 +147,7 @@ export function HomeSections() {
 </article>
 <article className="language-card">
 <div className="language-topline"><h3>English</h3><span aria-hidden="true" className="language-mark">A</span></div>
-<div aria-label="English: 6 of 6 hearts" className="hearts"><span aria-hidden="true">♥ ♥ ♥ ♥ ♥ ♥</span><span className="sr-only">6 of 6 hearts</span></div>
+<div aria-label="English: 5 of 6 hearts" className="hearts"><span aria-hidden="true">♥ ♥ ♥ ♥ ♥ <span className="heart-empty">♡</span></span><span className="sr-only">5 of 6 hearts</span></div>
 </article>
 <article className="language-card">
 <div className="language-topline"><h3>French</h3><span aria-hidden="true" className="language-mark">É</span></div>
