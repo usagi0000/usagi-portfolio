@@ -4,14 +4,13 @@ import { MiniGames } from "@/components/mini-games";
 import { PortfolioScripts } from "@/components/portfolio-scripts";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
+import { SkipLink } from "@/components/skip-link";
 import { SvgSprite } from "@/components/svg-sprite";
 
 export default function HomePage() {
   return (
     <>
-      <a className="skip-link" href="#main-content">
-        Skip to content
-      </a>
+      <SkipLink />
       <SiteHeader />
       <SvgSprite />
       <main className="page-shell" id="main-content">

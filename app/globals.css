@@ -162,6 +162,22 @@
     }
 
     .theme-toggle { font-size: 1.2rem; transition: transform .3s ease, box-shadow .3s ease; }
+    .lang-toggle {
+      display: inline-flex;
+      height: 42px;
+      align-items: center;
+      gap: 5px;
+      padding: 0 12px;
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      background: var(--surface);
+      color: var(--muted);
+      cursor: pointer;
+      font-size: .74rem;
+      font-weight: 900;
+      letter-spacing: .04em;
+    }
+    .lang-toggle .is-active { color: var(--pink-deep); }
     .theme-toggle:hover { transform: rotate(14deg) translateY(-2px); box-shadow: 3px 5px 0 var(--lilac); }
     .menu-toggle { display: none; font-size: 1.15rem; }
 
@@ -1005,7 +1021,7 @@
       align-items: center;
       gap: 10px;
       color: #fffaf7;
-      font-size: clamp(1.1rem, 2.2vw, 1.55rem);
+      font-size: .91rem;
       font-weight: 800;
       text-decoration-color: rgba(255, 250, 247, .4);
       text-underline-offset: 6px;
@@ -1224,4 +1240,4 @@
     .project-source a{color:var(--pink-deep);font-weight:800}
     @media(max-width:760px){.project-gallery{grid-template-columns:1fr}}
 
-.nav-links{display:flex;align-items:center;justify-content:center;gap:clamp(13px,2.1vw,28px)}.nav-links a{color:var(--muted);text-decoration:none;font-size:.88rem;font-weight:700}.nav-links a:hover{color:var(--pink-deep)}.nav-actions{display:flex;align-items:center;gap:10px}.menu-toggle{display:none;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid var(--line);border-radius:15px;background:var(--surface);color:var(--ink);cursor:pointer}.theme-toggle{display:grid;width:42px;height:42px;place-items:center;border:1px solid var(--line);border-radius:15px;background:var(--surface);color:var(--ink);cursor:pointer}.theme-toggle span{font-size:1.2rem}@media(max-width:980px){.nav-links{gap:13px}.nav-links a{font-size:.81rem}}@media(max-width:760px){.nav-wrap{position:relative;width:min(100% - 28px,1160px);min-height:68px}.menu-toggle{display:grid}.nav-actions{margin-left:auto}.nav-links{position:absolute;top:calc(100% + 8px);right:0;left:0;display:none;align-items:stretch;padding:12px;border:1px solid var(--line);border-radius:19px;background:var(--surface);box-shadow:var(--shadow)}.nav-links.is-open{display:grid}.nav-links a{padding:10px 12px;border-radius:11px;font-size:.92rem}.nav-links a:hover{background:var(--surface-soft)}.nav-contact{margin-top:3px;text-align:center}}
+.nav-links{display:flex;align-items:center;justify-content:center;gap:clamp(13px,2.1vw,28px)}.nav-links a{color:var(--muted);text-decoration:none;font-size:.88rem;font-weight:700}.nav-links a:hover{color:var(--pink-deep)}.nav-actions{display:flex;align-items:center;gap:10px}.menu-toggle{display:none;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid var(--line);border-radius:15px;background:var(--surface);color:var(--ink);cursor:pointer}.theme-toggle{display:grid;width:42px;height:42px;place-items:center;border:1px solid var(--line);border-radius:15px;background:var(--surface);color:var(--ink);cursor:pointer}.lang-toggle{display:inline-flex;height:42px;align-items:center;gap:5px;padding:0 12px;border:1px solid var(--line);border-radius:15px;background:var(--surface);color:var(--muted);cursor:pointer;font-size:.74rem;font-weight:900;letter-spacing:.04em}.lang-toggle .is-active{color:var(--pink-deep)}.theme-toggle span{font-size:1.2rem}@media(max-width:980px){.nav-links{gap:13px}.nav-links a{font-size:.81rem}}@media(max-width:760px){.nav-wrap{position:relative;width:min(100% - 28px,1160px);min-height:68px}.menu-toggle{display:grid}.nav-actions{margin-left:auto}.nav-links{position:absolute;top:calc(100% + 8px);right:0;left:0;display:none;align-items:stretch;padding:12px;border:1px solid var(--line);border-radius:19px;background:var(--surface);box-shadow:var(--shadow)}.nav-links.is-open{display:grid}.nav-links a{padding:10px 12px;border-radius:11px;font-size:.92rem}.nav-links a:hover{background:var(--surface-soft)}.nav-contact{margin-top:3px;text-align:center}}

@@ -1,17 +1,54 @@
+"use client";
+
 import Link from "next/link";
 
+import { useLanguage } from "@/components/language-provider";
+
+const COPY = {
+  en: {
+    eyebrow: "Portfolio · Oran, Algeria",
+    hello: "Hi i'm",
+    role: "Creative developer, designer",
+    roleTags: "AI · Web · UI/UX · Art · 3D",
+    location: "Oran,Algeria 31000",
+    explore: "Explore my portfolio",
+    downloadCv: "Download CV",
+    contact: "Contact me !",
+    artTitle: "A smiling computer with a little cat, flowers, and creative tools",
+    petFlower: "Pet the flower five times to open Hanamori garden mini-game",
+    petCat: "Pet the cat five times to open Neko Tabi mini-game",
+    sticker: "✿ pet cat or flower 5×",
+  },
+  fr: {
+    eyebrow: "Portfolio · Oran, Algérie",
+    hello: "Salut, je suis",
+    role: "Développeuse créative, designer",
+    roleTags: "IA · Web · UI/UX · Art · 3D",
+    location: "Oran, Algérie 31000",
+    explore: "Explorer mon portfolio",
+    downloadCv: "Télécharger le CV",
+    contact: "Me contacter !",
+    artTitle: "Un ordinateur souriant avec un petit chat, des fleurs et des outils créatifs",
+    petFlower: "Caresse la fleur cinq fois pour ouvrir le mini-jeu du jardin Hanamori",
+    petCat: "Caresse le chat cinq fois pour ouvrir le mini-jeu Neko Tabi",
+    sticker: "✿ caresse le chat ou la fleur 5×",
+  },
+} as const;
+
 export function Hero() {
+  const { lang } = useLanguage();
+  const copy = COPY[lang];
   return (
 <section aria-labelledby="hero-title" className="hero">
 <div className="hero-copy">
-<p className="eyebrow">Portfolio · Oran, Algeria</p>
-<h1 id="hero-title">Hi i'm <span className="name">Sarra,</span></h1>
-<p className="hero-role">Creative developer, designer<br />AI · Web · UI/UX · Art · 3D</p>
-<p className="hero-location"><span aria-hidden="true">⌖</span> Oran,Algeria 31000</p>
+<p className="eyebrow">{copy.eyebrow}</p>
+<h1 id="hero-title">{copy.hello} <span className="name">Sarra,</span></h1>
+<p className="hero-role">{copy.role}<br />{copy.roleTags}</p>
+<p className="hero-location"><span aria-hidden="true">⌖</span> {copy.location}</p>
 <div className="hero-buttons">
-<Link className="button" href="#education">Explore my portfolio <span aria-hidden="true">↓</span></Link>
-<a className="button button-soft" download href="/Sarra_Zradni_CV.pdf">Download CV <span aria-hidden="true">↓</span></a>
-<Link className="button button-soft" href="#foot">Contact me ! <span aria-hidden="true">↗</span></Link>
+<Link className="button" href="#education">{copy.explore} <span aria-hidden="true">↓</span></Link>
+<a className="button button-soft" download href="/Sarra_Zradni_CV.pdf">{copy.downloadCv} <span aria-hidden="true">↓</span></a>
+<Link className="button button-soft" href="#foot">{copy.contact} <span aria-hidden="true">↗</span></Link>
 </div>
 </div>
 <div className="hero-art-wrap">
@@ -22,7 +59,7 @@ export function Hero() {
 <div className="hero-scene" id="hero-scene">
 <div className="hero-bob">
 <svg aria-labelledby="hero-art-title" className="hero-art" viewBox="0 0 520 430">
-<title id="hero-art-title">A smiling computer with a little cat, flowers, and creative tools</title>
+<title id="hero-art-title">{copy.artTitle}</title>
 <defs>
 <radialGradient cx="50%" cy="45%" id="scene-glow" r="60%">
 <stop offset="0" stopColor="#fff8ed"></stop>
@@ -74,7 +111,7 @@ export function Hero() {
 <path d="M122 323h288l-29 24H151z" fill="#30253a" stroke="#30253a" strokeLinejoin="round" strokeWidth="5"></path>
 <path d="M162 326h209l-15 12H177z" fill="#f7df86"></path>
 <rect fill="#fffefa" height={5} opacity=".75" rx="2.5" width="49" x="242" y="319"></rect>
-<g aria-label="Pet the flower five times to open Hanamori garden mini-game" className="flower-click-target" id="hero-flower" role="button" tabIndex={0}>
+<g aria-label={copy.petFlower} className="flower-click-target" id="hero-flower" role="button" tabIndex={0}>
 <path d="M77 278h61l-9 66H87z" fill="url(#flower-pot)" filter="url(#scene-shadow)" stroke="#30253a" strokeLinejoin="round" strokeWidth="4"></path>
 <path d="M75 278h65" fill="none" stroke="#30253a" strokeLinecap="round" strokeWidth="6"></path>
 <path d="M93 296h28" fill="none" opacity=".68" stroke="#fff8ed" strokeLinecap="round" strokeWidth="4"></path>
@@ -114,7 +151,7 @@ export function Hero() {
 <circle cx="450" cy="289" fill="#a7d8c8" r="8" stroke="#30253a" strokeWidth="2"></circle>
 </g>
 <path className="svg-heart" d="M282 66c4-10 16-10 20 0 5 11-7 21-10 25-3-4-15-14-10-25Z" fill="#c95883"></path>
-<g aria-label="Pet the cat five times to open Neko Tabi mini-game" className="svg-cat" filter="url(#scene-shadow)" id="hero-cat" role="button" tabIndex={0}>
+<g aria-label={copy.petCat} className="svg-cat" filter="url(#scene-shadow)" id="hero-cat" role="button" tabIndex={0}>
 <g className="cat-drawing" id="cat-drawing">
 <path className="svg-tail" d="M433 112c27 10 44-5 39-21-4-13-17-17-25-8" fill="none" stroke="#30253a" strokeLinecap="round" strokeWidth="13"></path>
 <path d="M348 74l3-36q1-8 9-4l24 17M401 51l24-18q8-5 10 5l5 36" fill="#fff2e8" stroke="#30253a" strokeLinejoin="round" strokeWidth="4"></path>
@@ -150,7 +187,7 @@ export function Hero() {
 </g>
 </g>
 </svg>
-<div aria-hidden="true" className="hero-sticker">✿ pet cat or flower 5×</div>
+<div aria-hidden="true" className="hero-sticker">{copy.sticker}</div>
 <div aria-hidden="true" className="hero-note">♥</div>
 </div>
 </div>
