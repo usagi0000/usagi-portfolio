@@ -77,7 +77,7 @@ export function SiteHeader({ base = "" }: { base?: string }) {
 <Link className="nav-contact" href={`${base}#foot`}>Contact</Link>
 </nav>
 <div className="nav-actions">
-<button aria-label="Switch to dark theme" aria-pressed="false" className="theme-toggle" id="theme-toggle" title="Switch theme" type="button"><span aria-hidden="true">☾</span></button>
+<button aria-label="Switch to light theme" aria-pressed="true" className="theme-toggle" id="theme-toggle" title="Switch theme" type="button"><span aria-hidden="true">☀</span></button>
 <button aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation menu" className="menu-toggle" id="menu-toggle" type="button"><span aria-hidden="true">☰</span></button>
 </div>
 </div>

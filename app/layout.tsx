@@ -12,10 +12,10 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#fbf8f5",
+  themeColor: "#1c1723",
 };
 
-const THEME_INIT = `(function(){try{var t=localStorage.getItem('usagi-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();`;
+const THEME_INIT = `(function(){try{var t=localStorage.getItem('usagi-theme')||'dark';document.documentElement.dataset.theme=t;}catch(e){}})();`;
 
 export default function RootLayout({
   children,
@@ -23,7 +23,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" data-theme="dark" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT }} />
       </head>
