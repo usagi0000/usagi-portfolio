@@ -37,24 +37,17 @@ export function HomeSections() {
 </div>
 <div className="education-list">
 <article className="education-card panel">
-<span className="date-badge">Sep 2015 - jul 2017</span>
-<div>
-<h3>Mohamed Ben Othmane El Kebir High School</h3>
-<ul><li>1st Baccalauréat, Experimental science</li></ul>
-</div>
-</article>
-<article className="education-card panel">
-<span className="date-badge">Sep 2017 - jul 2018</span>
-<div>
-<h3>Mohamed Ben Othmane El Kebir High School</h3>
-<ul><li>2nd Baccalauréat, Experimental science</li></ul>
-</div>
-</article>
-<article className="education-card panel">
-<span className="date-badge">Sep 2018 - jul 2023</span>
+<span className="date-badge">Sep 2021 - Jul 2023</span>
 <div>
 <h3>University of Sciences and Techniques of Oran _ Mohamed Boudiaf (USTO-MB)</h3>
-<ul><li>Master, Artificial Intelligence</li></ul>
+<ul><li>Master, Artificial Intelligence — With Honors</li></ul>
+</div>
+</article>
+<article className="education-card panel">
+<span className="date-badge">Sep 2018 - Jul 2021</span>
+<div>
+<h3>University of Sciences and Techniques of Oran _ Mohamed Boudiaf (USTO-MB)</h3>
+<ul><li>Licence, Computer Science</li></ul>
 </div>
 </article>
 </div>
@@ -69,23 +62,28 @@ export function HomeSections() {
 </div>
 <div className="experience-list">
 <article className="experience-card panel">
-<span className="experience-type">April 2024 – May 2025</span>
+<span className="experience-type">December 2026 · Personal project</span>
 <div>
-<h3>Pédaludique</h3>
-<p className="experience-role">Web Developer · Shopify Developer · Product &amp; Visual Designer</p>
-<ul><li>Customized and developed the Pédaludique Shopify storefront using Dawn, Liquid, HTML, CSS, JavaScript, and metafields.</li><li>Designed the Duo Alphabet (casse-tête), including its product visuals and packaging.</li><li>Illustrated all drawings for the Busy Book en français and created 3D models, renders, and visual assets for educational products.</li></ul>
+<h3>Spoonful</h3>
+<p className="experience-role">Web Developer · UI/UX Designer · Content Creator</p>
+<ul>
+<li>Designed and built Spoonful, a responsive recipe-sharing website featuring recipes from TikTok, other creators, and my own kitchen.</li>
+<li>Created the recipe index, category filters, search, featured and recent sections, and detailed recipe pages with ingredients, steps, and prep/cook times.</li>
+<li>Built a credit-first experience where every recipe links back to its original creator, plus an About &amp; credits page.</li>
+</ul>
+<p className="experience-link"><a href="https://spoonful9.netlify.app/" rel="noreferrer" target="_blank">Visit spoonful9.netlify.app ↗</a></p>
 </div>
 </article>
 <article className="experience-card panel">
-<span className="experience-type">Independent project</span>
+<span className="experience-type">September 2026</span>
 <div>
-<h3>Adam — Baby Tracking App</h3>
-<p className="experience-role">UI/UX Designer · Visual Designer · App Concept &amp; Development</p>
+<h3>Kika Maison</h3>
+<p className="experience-role">Web Design &amp; Development</p>
 <ul>
-<li>Designed a baby-care tracking app covering sleep, feeding, diapers, bath and care, health, vaccinations, growth, milestones, calendar, history, and insights.</li>
-<li>Created custom UI icons, baby mascot illustrations, awake/asleep artwork, and other visual elements.</li>
-<li>Designed the interface and interaction system with a cute, soft pastel visual direction focused on quick everyday tracking.</li>
+<li>Worked on a web presence project as part of the user&apos;s portfolio of web and design work.</li>
+<li>Applied a combination of visual design and front-end development skills to create a polished digital experience.</li>
 </ul>
+<p className="experience-link"><a href="https://kika-maison.netlify.app/" rel="noreferrer" target="_blank">Visit kika-maison.netlify.app ↗</a></p>
 </div>
 </article>
 <article className="experience-card panel">
@@ -102,28 +100,23 @@ export function HomeSections() {
 </div>
 </article>
 <article className="experience-card panel">
-<span className="experience-type">September 2026</span>
+<span className="experience-type">Independent project</span>
 <div>
-<h3>Kika Maison</h3>
-<p className="experience-role">Web Design &amp; Development</p>
+<h3>Adam — Baby Tracking App</h3>
+<p className="experience-role">UI/UX Designer · Visual Designer · App Concept &amp; Development</p>
 <ul>
-<li>Worked on a web presence project as part of the user&apos;s portfolio of web and design work.</li>
-<li>Applied a combination of visual design and front-end development skills to create a polished digital experience.</li>
+<li>Designed a baby-care tracking app covering sleep, feeding, diapers, bath and care, health, vaccinations, growth, milestones, calendar, history, and insights.</li>
+<li>Created custom UI icons, baby mascot illustrations, awake/asleep artwork, and other visual elements.</li>
+<li>Designed the interface and interaction system with a cute, soft pastel visual direction focused on quick everyday tracking.</li>
 </ul>
-<p className="experience-link"><a href="https://kika-maison.netlify.app/" rel="noreferrer" target="_blank">Visit kika-maison.netlify.app ↗</a></p>
 </div>
 </article>
 <article className="experience-card panel">
-<span className="experience-type">December 2026 · Personal project</span>
+<span className="experience-type">April 2024 – May 2025</span>
 <div>
-<h3>Spoonful</h3>
-<p className="experience-role">Web Developer · UI/UX Designer · Content Creator</p>
-<ul>
-<li>Designed and built Spoonful, a responsive recipe-sharing website featuring recipes from TikTok, other creators, and my own kitchen.</li>
-<li>Created the recipe index, category filters, search, featured and recent sections, and detailed recipe pages with ingredients, steps, and prep/cook times.</li>
-<li>Built a credit-first experience where every recipe links back to its original creator, plus an About &amp; credits page.</li>
-</ul>
-<p className="experience-link"><a href="https://spoonful9.netlify.app/" rel="noreferrer" target="_blank">Visit spoonful9.netlify.app ↗</a></p>
+<h3>Pédaludique</h3>
+<p className="experience-role">Web Developer · Shopify Developer · Product &amp; Visual Designer</p>
+<ul><li>Customized and developed the Pédaludique Shopify storefront using Dawn, Liquid, HTML, CSS, JavaScript, and metafields.</li><li>Designed the Duo Alphabet (casse-tête), including its product visuals and packaging.</li><li>Illustrated all drawings for the Busy Book en français and created 3D models, renders, and visual assets for educational products.</li></ul>
 </div>
 </article>
 </div>
