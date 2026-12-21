@@ -145,14 +145,8 @@ const COPY = {
       title: "SKILLS",
       sub: "Creative, technical, and office skills",
     },
-    interest: {
-      kicker: "05 · Outside the canvas",
-      title: "INTEREST",
-      sub: "Things that catch my curiosity",
-      items: ["Foreign Languages", "Animation", "Art and creativity", "Paint", "Digital artist", "Manga", "game development"],
-    },
     contact: {
-      kicker: "06 · Contact",
+      kicker: "05 · Contact",
       title: "Contact Me !",
       sub: "Let’s create something together — reach out any time.",
       location: "Oran,Algeria 31000",
@@ -298,14 +292,8 @@ const COPY = {
       title: "COMPÉTENCES",
       sub: "Compétences créatives, techniques et bureautiques",
     },
-    interest: {
-      kicker: "05 · En dehors de la toile",
-      title: "INTÉRÊTS",
-      sub: "Ce qui éveille ma curiosité",
-      items: ["Langues Étrangères", "Animation", "Art et créativité", "Peinture", "Artiste numérique", "Manga", "Développement de jeux"],
-    },
     contact: {
-      kicker: "06 · Contact",
+      kicker: "05 · Contact",
       title: "Contactez-Moi !",
       sub: "Créons quelque chose ensemble — écrivez-moi quand vous voulez.",
       location: "Oran, Algérie 31000",
@@ -315,23 +303,13 @@ const COPY = {
   },
 };
 
+
 const SKILL_FR: Record<string, string> = {
   "Mobile App Development": "Développement d’Applications Mobiles",
-  "Shopify Theme Development": "Développement de Thèmes Shopify",
-  "Shopify App Development": "Développement d’Applications Shopify",
-  "UI/UX Design": "Design UI/UX",
-  "Web Design": "Design Web",
-  "Graphic Design": "Design Graphique",
   "Digital Illustration": "Illustration Numérique",
-  "Drawing": "Dessin",
-  "2D Art": "Art 2D",
-  "3D Modeling": "Modélisation 3D",
-  "Product Rendering": "Rendu Produit",
   "Image Processing": "Traitement d’Images",
   "Satellite Image Processing": "Traitement d’Images Satellites",
 };
-
-const INTEREST_ICONS = ["doodle-language", "doodle-animation", "doodle-art", "doodle-paint", "doodle-digital", "doodle-manga", "doodle-game"];
 
 export function HomeSections() {
   const { lang } = useLanguage();
@@ -446,25 +424,11 @@ export function HomeSections() {
 <p>{copy.skills.sub}</p>
 </div>
 <div className="tag-grid">
-  {SKILLS.map((skill) => (
-    <span className="skill-tag" key={skill.icon}>
-      <Image alt="" aria-hidden="true" className="skill-icon" src={`/icons/skills/${skill.icon}.svg`} width={36} height={36} />
-      <span className="skill-label">{lang === "fr" ? (SKILL_FR[skill.label] ?? skill.label) : skill.label}</span>
-    </span>
-  ))}
-</div>
-</section>
-<section aria-labelledby="interest-title" className="section" id="interest">
-<div className="section-heading">
-<div>
-<span className="section-kicker">{copy.interest.kicker}</span>
-<h2 id="interest-title">{copy.interest.title}</h2>
-</div>
-<p>{copy.interest.sub}</p>
-</div>
-<div className="interest-grid">
-{copy.interest.items.map((label, i) => (
-<article className="interest-card" key={INTEREST_ICONS[i]}><svg aria-hidden="true" className="interest-icon" focusable="false" viewBox="0 0 64 64"><use href={`#${INTEREST_ICONS[i]}`} /></svg><strong>{label}</strong></article>
+{SKILLS.map((skill) => (
+<span className="skill-tag" key={skill.icon}>
+<Image alt="" aria-hidden="true" className="skill-icon" src={`/icons/skills/${skill.icon}.svg`} width={36} height={36} />
+<span className="skill-label">{lang === "fr" ? (SKILL_FR[skill.label] ?? skill.label) : skill.label}</span>
+</span>
 ))}
 </div>
 </section>

@@ -951,59 +951,6 @@
 
     .skill-tag:hover .skill-icon { transform: rotate(-8deg) scale(1.08); }
 
-    .interest-grid {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 14px;
-    }
-
-    .interest-card {
-      position: relative;
-      min-height: 142px;
-      padding: 19px;
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      justify-content: space-between;
-      overflow: hidden;
-      border: 1px solid var(--line);
-      border-radius: 21px;
-      background: var(--surface);
-      box-shadow: 0 9px 23px rgba(62, 39, 73, .05);
-      transform-style: preserve-3d;
-      transition: transform .3s ease, box-shadow .3s ease;
-    }
-
-    .interest-card:hover { transform: perspective(800px) rotateX(5deg) rotateY(-5deg) translateY(-7px); box-shadow: 0 20px 30px rgba(62, 39, 73, .13); }
-
-    .interest-card:nth-child(4n + 1) { background: color-mix(in srgb, var(--butter) 24%, var(--surface)); }
-    .interest-card:nth-child(4n + 2) { background: color-mix(in srgb, var(--mint) 22%, var(--surface)); }
-    .interest-card:nth-child(4n + 3) { background: color-mix(in srgb, var(--pink) 18%, var(--surface)); }
-
-    .interest-icon {
-      display: block;
-      width: 55px;
-      height: 55px;
-      overflow: visible;
-      filter: drop-shadow(2px 4px 0 rgba(48, 37, 58, .13));
-      transform: rotate(-5deg);
-      transition: transform .3s cubic-bezier(.2,.8,.3,1.2);
-    }
-
-    .interest-card:nth-child(even) .interest-icon { transform: rotate(6deg); }
-    .interest-card:hover .interest-icon, .interest-card:nth-child(even):hover .interest-icon { transform: translateY(-5px) translateZ(25px) rotate(-10deg) scale(1.1); }
-    .interest-card strong { max-width: 150px; font-size: .98rem; line-height: 1.27; }
-    .interest-card::after {
-      position: absolute;
-      right: -14px;
-      bottom: -21px;
-      width: 76px;
-      height: 76px;
-      border: 1px solid rgba(48, 37, 58, .09);
-      border-radius: 50%;
-      content: "";
-    }
-
     .contact-card {
       display: grid;
       grid-template-columns: .85fr 1.15fr;
@@ -1197,7 +1144,6 @@
       .nav-links a { font-size: .81rem; }
       .hero { min-height: 500px; }
       .language-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .interest-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
 
     @media (max-width: 760px) {
@@ -1250,8 +1196,6 @@
       .language-card { min-height: 155px; padding: 16px; border-radius: 18px; }
       .language-card h3 { font-size: 1rem; }
       .hearts { gap: 3px; font-size: .98rem; }
-      .interest-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-      .interest-card { min-height: 125px; padding: 15px; }
       .contact-card { padding: 24px 18px; }
     }
 
@@ -1259,7 +1203,7 @@
       *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
       .motion-ready .reveal { opacity: 1 !important; translate: none !important; }
       .hero-scene, .hero-bob { transform: none !important; }
-      .education-card:hover, .language-card:hover, .certificate-card:hover, .skill-tag:hover, .interest-card:hover { transform: none !important; }
+      .education-card:hover, .language-card:hover, .certificate-card:hover, .skill-tag:hover { transform: none !important; }
     }
   
     .project-card { cursor:pointer; text-decoration:none; color:inherit; display:block; }

@@ -9,7 +9,7 @@ const COPY = {
   en: {
     backTop: "Z.Sarra, back to top",
     navAria: "Primary navigation",
-    nav: ["Education & Learning", "Experience", "Projects", "Skills", "Interest", "Contact"],
+    nav: ["Education & Learning", "Experience", "Projects", "Skills", "Contact"],
     themeLight: "Switch to light theme",
     themeDark: "Switch to dark theme",
     themeTitle: "Switch theme",
@@ -20,7 +20,7 @@ const COPY = {
   fr: {
     backTop: "Z.Sarra, retour en haut",
     navAria: "Navigation principale",
-    nav: ["Éducation & Apprentissage", "Expérience", "Projets", "Compétences", "Intérêts", "Contact"],
+    nav: ["Éducation & Apprentissage", "Expérience", "Projets", "Compétences", "Contact"],
     themeLight: "Passer au thème clair",
     themeDark: "Passer au thème sombre",
     themeTitle: "Changer de thème",
@@ -38,7 +38,6 @@ export function SiteHeader({ base = "" }: { base?: string }) {
     `${base}#experience`,
     `${base}#projects`,
     `${base}#skills`,
-    `${base}#interest`,
   ];
 
   useEffect(() => {
@@ -107,7 +106,7 @@ export function SiteHeader({ base = "" }: { base?: string }) {
 </Link>
 <nav aria-label={copy.navAria} className="nav-links" id="primary-nav">
 {links.map((href, i) => <Link href={href} key={href}>{copy.nav[i]}</Link>)}
-<Link className="nav-contact" href={`${base}#foot`}>{copy.nav[5]}</Link>
+<Link className="nav-contact" href={`${base}#foot`}>{copy.nav[4]}</Link>
 </nav>
 <div className="nav-actions">
 <button aria-label={copy.langAria} className="lang-toggle" id="lang-toggle" onClick={toggleLang} title={copy.langAria} type="button"><span className={lang === "fr" ? "is-active" : ""}>FR</span><span aria-hidden="true">/</span><span className={lang === "en" ? "is-active" : ""}>ENG</span></button>

@@ -58,7 +58,7 @@ export function initChrome(): () => void {
   let revealObserver: IntersectionObserver | null = null;
   if ("IntersectionObserver" in window && !reducedMotion.matches) {
     const animatedElements = document.querySelectorAll<HTMLElement>(
-      ".section-heading, .education-card, .language-card, .certification-intro, .certificate-card, .skill-tag, .interest-card, .contact-card",
+      ".section-heading, .education-card, .language-card, .certification-intro, .certificate-card, .skill-tag, .contact-card",
     );
     animatedElements.forEach((element, index) => {
       element.classList.add("reveal");
