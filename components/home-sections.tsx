@@ -258,41 +258,31 @@ export function HomeSections() {
 </div>
 </section>
 <section aria-labelledby="contact-title" className="section" id="foot">
-<div className="contact-card">
-<div className="contact-copy">
+<div className="section-heading">
+<div>
 <span className="section-kicker">08 · Contact</span>
 <h2 id="contact-title">Contact Me !</h2>
+</div>
+<p>Let’s create something together — reach out any time.</p>
+</div>
+<div className="contact-card">
+<div className="contact-copy">
 <ul className="contact-details">
 <li><span aria-hidden="true" className="detail-icon">⌖</span><span>Oran,Algeria 31000</span></li>
-<li><span aria-hidden="true" className="detail-icon">✉</span><a href="mailto:zradnisarra1999@gmail.com">zradnisarra1999@gmail.com</a></li>
+<li><span aria-hidden="true" className="detail-icon">↓</span><a download href="/Sarra_Zradni_CV.pdf">Download CV</a></li>
 </ul>
-<div className="social-row">
-<a className="social-link" href="https://www.instagram.com/zradni_sarra/" rel="noreferrer" target="_blank"><span aria-hidden="true">◎</span> instagram</a>
-<a className="social-link" href="https://www.linkedin.com/in/sarra-zradni-31195b283/" rel="noreferrer" target="_blank"><span aria-hidden="true">in</span> LinkedIn</a>
 </div>
-<svg aria-hidden="true" className="contact-doodle" focusable="false" viewBox="0 0 220 165">
-<ellipse cx="110" cy="153" fill="#120f18" opacity=".24" rx="80" ry="10"></ellipse>
-<path d="m49 54 8-26 25 18M137 46l25-18 8 26" fill="#fff5e9" stroke="#30253a" strokeLinejoin="round" strokeWidth="4"></path>
-<rect fill="#fff5e9" height={99} rx="20" stroke="#30253a" strokeWidth="4" width="160" x="30" y="49"></rect>
-<path d="M35 119 86 91m99 28-51-28" fill="none" stroke="#d8bfcb" strokeLinecap="round" strokeWidth="3"></path>
-<path d="M77 87q8-8 16 0m34 0q8-8 16 0" fill="none" stroke="#30253a" strokeLinecap="round" strokeWidth="4"></path>
-<path d="M99 104q11 12 22 0" fill="none" stroke="#c95883" strokeLinecap="round" strokeWidth="4"></path>
-<ellipse cx="73" cy="100" fill="#f3a6bd" opacity=".7" rx="9" ry="5"></ellipse>
-<ellipse cx="147" cy="100" fill="#f3a6bd" opacity=".7" rx="9" ry="5"></ellipse>
-<path d="M58 131h104" fill="none" stroke="#f3a6bd" strokeLinecap="round" strokeWidth="4"></path>
-<path className="contact-heart" d="M105 15c4-9 15-8 18-1 4 9-6 17-13 23-8-6-17-14-13-22 2-5 6-6 8 0Z" fill="#f3a6bd" stroke="#30253a" strokeWidth="2.5"></path>
-<path d="m16 53 5-11 5 11 11 5-11 5-5 11-5-11-11-5z" fill="#f7df86" stroke="#30253a" strokeLinejoin="round" strokeWidth="2"></path>
-<circle cx="203" cy="54" fill="#a7d8c8" r="5"></circle>
-</svg>
+<div className="contact-right">
+<a className="contact-email" href="mailto:zradnisarra1999@gmail.com"><span aria-hidden="true" className="contact-email-icon">✉</span> zradnisarra1999@gmail.com</a>
+<div className="contact-logos">
+<span aria-hidden="true" className="contact-star">⌖</span>
+<div aria-label="Social links" className="social-row">
+<a aria-label="Instagram" className="social-link social-logo-link" href="https://www.instagram.com/zradni_sarra/" rel="noreferrer" target="_blank" title="Instagram"><svg aria-hidden="true" className="social-icon" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" viewBox="0 0 24 24"><rect height="20" rx="5" width="20" x="2" y="2"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle></svg></a>
+<a aria-label="GitHub" className="social-link social-logo-link" href="https://github.com/usagi0000" rel="noreferrer" target="_blank" title="GitHub"><svg aria-hidden="true" className="social-icon" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.9.58.11.79-.25.79-.56v-2.17c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path></svg></a>
+<a aria-label="LinkedIn" className="social-link social-logo-link" href="https://www.linkedin.com/in/sarra-zradni-31195b283/" rel="noreferrer" target="_blank" title="LinkedIn"><svg aria-hidden="true" className="social-icon" fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.91 1.65-1.85 3.4-1.85 3.63 0 4.3 2.39 4.3 5.5v6.24zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"></path></svg></a>
 </div>
-<form className="contact-form" id="contact-form">
-<div className="field"><label htmlFor="name">name</label><input autoComplete="name" id="name" name="name" /></div>
-<div className="field"><label htmlFor="email">email</label><input autoComplete="email" id="email" name="email" type="email" /></div>
-<div className="field"><label htmlFor="subject">subject</label><input id="subject" name="subject" /></div>
-<div className="field"><label htmlFor="project-detail">project detail</label><textarea id="project-detail" name="project detail"></textarea></div>
-<p className="form-hint">Your email app opens with a draft; you choose whether to send.</p>
-<button className="button send-button" type="submit">send <span aria-hidden="true">↗</span></button>
-</form>
+</div>
+</div>
 </div>
 </section>
     </>

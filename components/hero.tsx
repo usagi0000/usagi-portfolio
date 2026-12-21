@@ -10,6 +10,7 @@ export function Hero() {
 <p className="hero-location"><span aria-hidden="true">⌖</span> Oran,Algeria 31000</p>
 <div className="hero-buttons">
 <Link className="button" href="#education">Explore my portfolio <span aria-hidden="true">↓</span></Link>
+<a className="button button-soft" download href="/Sarra_Zradni_CV.pdf">Download CV <span aria-hidden="true">↓</span></a>
 <Link className="button button-soft" href="#foot">Contact me ! <span aria-hidden="true">↗</span></Link>
 </div>
 </div>
