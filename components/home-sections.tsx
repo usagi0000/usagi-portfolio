@@ -13,13 +13,11 @@ const COPY = {
       kicker: "A little about me",
       title: "About Me",
       sub: "A creative developer who loves mixing technology with art and imagination.",
-      p1a: "Hi, I’m",
-      p1b: "— a creative developer and designer who loves bringing ideas to life through code, design, and illustration.",
-      p2a: "I have a",
-      p2strong: "Master’s degree in Computer Science, specialized in Artificial Intelligence",
-      p2b: ", but my work goes beyond technology. I enjoy combining my technical background with my passion for web design, digital art, illustration, and 3D modeling to create experiences that feel both functional and full of personality.",
-      p3: "I’ve worked on websites, Shopify stores, visual identities, illustrations, product designs, and interactive projects, always paying attention to the little details that make a project feel unique. I also enjoy experimenting with new ideas and turning them into playful, polished digital experiences.",
-      p4: "I enjoy working at the intersection of technology and creativity — turning ideas into websites, digital products, illustrations, and interactive experiences.",
+      paragraphs: [
+        "I'm a creative developer and multidisciplinary designer with a Master's degree in Artificial Intelligence.",
+        "I enjoy combining technology and creativity to build meaningful digital experiences — from web applications and UI design to illustration and 3D visuals.",
+        "I'm curious, detail-oriented, and always learning new ways to turn ideas into reality.",
+      ],
     },
     education: {
       kicker: "01 · Learning path",
@@ -47,17 +45,6 @@ const COPY = {
       sub: "Creative, web, product, and app development experience",
       items: [
         {
-          type: "December 2026 · Personal project",
-          title: "Spoonful",
-          role: "Web Developer · UI/UX Designer · Content Creator",
-          bullets: [
-            "Designed and built Spoonful, a responsive recipe-sharing website featuring recipes from TikTok, other creators, and my own kitchen.",
-            "Created the recipe index, category filters, search, featured and recent sections, and detailed recipe pages with ingredients, steps, and prep/cook times.",
-            "Built a credit-first experience where every recipe links back to its original creator, plus an About & credits page.",
-          ],
-          link: { href: "https://spoonful9.netlify.app/", label: "Visit spoonful9.netlify.app ↗" },
-        },
-        {
           type: "September 2026",
           title: "Kika Maison",
           role: "Web Design & Development",
@@ -66,17 +53,6 @@ const COPY = {
             "Applied a combination of visual design and front-end development skills to create a polished digital experience.",
           ],
           link: { href: "https://kika-maison.netlify.app/", label: "Visit kika-maison.netlify.app ↗" },
-        },
-        {
-          type: "Independent / freelance",
-          title: "Usagi Art & Creative Work",
-          role: "Digital Artist · Illustrator · 3D Artist · Web Designer",
-          bullets: [
-            "Create digital illustrations, anime-inspired artwork, acrylic paintings, 3D models, and rendered visual assets.",
-            "Design portfolio, shop, and social-media visuals with a playful kawaii-inspired aesthetic.",
-            "Combine illustration and web skills to build cohesive visual identities and interactive creative experiences.",
-          ],
-          link: { href: "https://usagi-art-shop.netlify.app/", label: "Visit usagi-art-shop.netlify.app ↗" },
         },
         {
           type: "Independent project",
@@ -165,13 +141,11 @@ const COPY = {
       kicker: "Un peu sur moi",
       title: "À Propos de Moi",
       sub: "Une développeuse créative qui aime mêler technologie, art et imagination.",
-      p1a: "Salut, je suis",
-      p1b: "— développeuse créative et designer, passionnée par l’idée de donner vie à des idées à travers le code, le design et l’illustration.",
-      p2a: "Je suis titulaire d’un",
-      p2strong: "Master en Informatique, spécialisé en Intelligence Artificielle",
-      p2b: ", mais mon travail va au-delà de la technologie. J’aime combiner mon parcours technique avec ma passion pour le design web, l’art numérique, l’illustration et la modélisation 3D pour créer des expériences à la fois fonctionnelles et pleines de personnalité.",
-      p3: "J’ai travaillé sur des sites web, des boutiques Shopify, des identités visuelles, des illustrations, des designs produit et des projets interactifs, en accordant toujours une attention particulière aux petits détails qui rendent un projet unique. J’aime aussi expérimenter de nouvelles idées et les transformer en expériences numériques ludiques et soignées.",
-      p4: "J’aime travailler à la croisée de la technologie et de la créativité — transformer des idées en sites web, produits numériques, illustrations et expériences interactives.",
+      paragraphs: [
+        "Je suis une développeuse créative et designer multidisciplinaire, titulaire d’un Master en Intelligence Artificielle.",
+        "J’aime combiner technologie et créativité pour créer des expériences numériques significatives — des applications web et du design UI aux illustrations et aux visuels 3D.",
+        "Je suis curieuse, attentive aux détails et toujours en train d’apprendre de nouvelles façons de donner vie aux idées.",
+      ],
     },
     education: {
       kicker: "01 · Parcours d’apprentissage",
@@ -199,17 +173,6 @@ const COPY = {
       sub: "Expérience créative, web, produit et développement d’applications",
       items: [
         {
-          type: "Décembre 2026 · Projet personnel",
-          title: "Spoonful",
-          role: "Développeuse Web · Designer UI/UX · Créatrice de Contenu",
-          bullets: [
-            "J’ai conçu et développé Spoonful, un site de partage de recettes responsive proposant des recettes de TikTok, d’autres créateurs et de ma propre cuisine.",
-            "J’ai créé l’index des recettes, les filtres par catégorie, la recherche, les sections à la une et récentes, ainsi que les pages recette détaillées avec ingrédients, étapes et temps de préparation/cuisson.",
-            "J’ai construit une expérience qui met les crédits en avant : chaque recette renvoie à son créateur d’origine, avec une page À propos & crédits.",
-          ],
-          link: { href: "https://spoonful9.netlify.app/", label: "Visiter spoonful9.netlify.app ↗" },
-        },
-        {
           type: "Septembre 2026",
           title: "Kika Maison",
           role: "Design Web & Développement",
@@ -218,17 +181,6 @@ const COPY = {
             "J’ai combiné compétences en design visuel et développement front-end pour créer une expérience numérique soignée.",
           ],
           link: { href: "https://kika-maison.netlify.app/", label: "Visiter kika-maison.netlify.app ↗" },
-        },
-        {
-          type: "Indépendant / freelance",
-          title: "Usagi Art & Travail Créatif",
-          role: "Artiste Numérique · Illustratrice · Artiste 3D · Designer Web",
-          bullets: [
-            "Je crée des illustrations numériques, des œuvres d’art inspirées de l’anime, des peintures acryliques, des modèles 3D et des éléments visuels rendus.",
-            "Je conçois des visuels pour portfolios, boutiques et réseaux sociaux avec une esthétique ludique inspirée du kawaii.",
-            "Je combine illustration et compétences web pour construire des identités visuelles cohérentes et des expériences créatives interactives.",
-          ],
-          link: { href: "https://usagi-art-shop.netlify.app/", label: "Visiter usagi-art-shop.netlify.app ↗" },
         },
         {
           type: "Projet indépendant",
@@ -341,16 +293,9 @@ export function HomeSections() {
 <p>{copy.about.sub}</p>
 </div>
 <div className="panel" style={{ padding: "clamp(24px,4vw,42px)" }}>
-<p style={{ fontSize: "1.12rem", lineHeight: "1.75", marginBottom: "18px" }}>
-          {copy.about.p1a} <strong>Sarra</strong> {copy.about.p1b}
-        </p>
-<p style={{ color: "var(--muted)", lineHeight: "1.75", marginBottom: "18px" }}>
-          {copy.about.p2a} <strong>{copy.about.p2strong}</strong>{copy.about.p2b}
-        </p>
-<p style={{ color: "var(--muted)", lineHeight: "1.75", marginBottom: "18px" }}>
-          {copy.about.p3}
-        </p>
-<p style={{ color: "var(--muted)", lineHeight: "1.75", margin: "0" }}>{copy.about.p4}</p>
+{copy.about.paragraphs.map((paragraph, index) => (
+<p key={index} style={{ fontSize: index === 0 ? "1.12rem" : undefined, color: index === 0 ? undefined : "var(--muted)", lineHeight: "1.75", margin: index === copy.about.paragraphs.length - 1 ? "0" : "0 0 18px" }}>{paragraph}</p>
+))}
 </div>
 </section>
 <section aria-labelledby="education-title" className="section" id="education">
@@ -429,7 +374,7 @@ return (
 <article className="project-card" key={item.slug}>
 <Link aria-label={item.title} className="project-cover" href={`/projects/${item.slug}`}>
 {project?.image && <Image alt={project.image.alt} height={600} src={project.image.src} unoptimized={project.image.src.endsWith(".svg")} width={960} />}
-<span className="project-pill">{item.number} · {item.type}</span>
+<span className="project-pill"><span>{item.number}</span><span className="project-pill-type"> · {item.type}</span></span>
 </Link>
 <div className="project-body">
 <h3><Link href={`/projects/${item.slug}`}>{item.title}</Link></h3>
