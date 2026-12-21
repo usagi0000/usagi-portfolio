@@ -305,7 +305,6 @@ const COPY = {
 
 
 const SKILL_FR: Record<string, string> = {
-  "Mobile App Development": "Développement d’Applications Mobiles",
   "Digital Illustration": "Illustration Numérique",
   "Image Processing": "Traitement d’Images",
   "Satellite Image Processing": "Traitement d’Images Satellites",
