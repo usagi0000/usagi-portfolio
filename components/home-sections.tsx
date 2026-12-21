@@ -22,8 +22,16 @@ const COPY = {
     },
     education: {
       kicker: "01 · Learning path",
-      title: "Education",
+      title: "Education & Learning",
       sub: "Education and study dates",
+      languagesTitle: "Languages",
+      coursesTitle: "Selected Courses",
+      courses: [
+        { title: "JavaScript Essential Training", meta: "LinkedIn · 2023" },
+        { title: "CSS Essential Training", meta: "LinkedIn · 2023" },
+        { title: "Blender 2.91 Essential Training", meta: "LinkedIn · 2023" },
+        { title: "Figma: Design to CSS", meta: "LinkedIn · 2023" },
+      ],
       items: [
         { date: "Sep 2021 - Jul 2023", school: "University of Sciences and Techniques of Oran _ Mohamed Boudiaf (USTO-MB)", degree: "Master, Artificial Intelligence — With Honors" },
         { date: "Sep 2018 - Jul 2021", school: "University of Sciences and Techniques of Oran _ Mohamed Boudiaf (USTO-MB)", degree: "Licence, Computer Science" },
@@ -110,7 +118,7 @@ const COPY = {
       items: [
         { name: "Arabic", mark: "ع", score: 6 },
         { name: "English", mark: "A", score: 5 },
-        { name: "French", mark: "É", score: 5 },
+        { name: "French", mark: "É", score: 4 },
         { name: "Japanese", mark: "あ", score: 3 },
       ],
     },
@@ -133,18 +141,18 @@ const COPY = {
       ],
     },
     skills: {
-      kicker: "06 · Things I work with",
+      kicker: "04 · Things I work with",
       title: "SKILLS",
       sub: "Creative, technical, and office skills",
     },
     interest: {
-      kicker: "07 · Outside the canvas",
+      kicker: "05 · Outside the canvas",
       title: "INTEREST",
       sub: "Things that catch my curiosity",
       items: ["Foreign Languages", "Animation", "Art and creativity", "Paint", "Digital artist", "Manga", "game development"],
     },
     contact: {
-      kicker: "08 · Contact",
+      kicker: "06 · Contact",
       title: "Contact Me !",
       sub: "Let’s create something together — reach out any time.",
       location: "Oran,Algeria 31000",
@@ -167,8 +175,16 @@ const COPY = {
     },
     education: {
       kicker: "01 · Parcours d’apprentissage",
-      title: "Éducation",
+      title: "Éducation & Apprentissage",
       sub: "Études et dates de formation",
+      languagesTitle: "Langues",
+      coursesTitle: "Cours sélectionnés",
+      courses: [
+        { title: "JavaScript Essential Training", meta: "LinkedIn · 2023" },
+        { title: "CSS Essential Training", meta: "LinkedIn · 2023" },
+        { title: "Blender 2.91 Essential Training", meta: "LinkedIn · 2023" },
+        { title: "Figma: Design to CSS", meta: "LinkedIn · 2023" },
+      ],
       items: [
         { date: "Sep 2021 - Juil 2023", school: "University of Sciences and Techniques of Oran _ Mohamed Boudiaf (USTO-MB)", degree: "Master, Intelligence Artificielle — Avec Mention" },
         { date: "Sep 2018 - Juil 2021", school: "University of Sciences and Techniques of Oran _ Mohamed Boudiaf (USTO-MB)", degree: "Licence, Informatique" },
@@ -278,18 +294,18 @@ const COPY = {
       ],
     },
     skills: {
-      kicker: "06 · Ce que j’utilise",
+      kicker: "04 · Ce que j’utilise",
       title: "COMPÉTENCES",
       sub: "Compétences créatives, techniques et bureautiques",
     },
     interest: {
-      kicker: "07 · En dehors de la toile",
+      kicker: "05 · En dehors de la toile",
       title: "INTÉRÊTS",
       sub: "Ce qui éveille ma curiosité",
       items: ["Langues Étrangères", "Animation", "Art et créativité", "Peinture", "Artiste numérique", "Manga", "Développement de jeux"],
     },
     contact: {
-      kicker: "08 · Contact",
+      kicker: "06 · Contact",
       title: "Contactez-Moi !",
       sub: "Créons quelque chose ensemble — écrivez-moi quand vous voulez.",
       location: "Oran, Algérie 31000",
@@ -367,6 +383,27 @@ export function HomeSections() {
 </article>
 ))}
 </div>
+<div className="learning-extras">
+<div className="learning-box panel">
+<h3>{copy.education.languagesTitle}</h3>
+<div className="language-list">
+{copy.languages.items.map((item) => (
+<div className="language-row" key={item.name}>
+<span className="language-name">{item.name}</span>
+<div aria-label={heartsAria(item.name, item.score)} className="hearts"><span aria-hidden="true">{"♥ ".repeat(item.score).trim()}{item.score < 6 && <><span> </span><span className="heart-empty">{"♡ ".repeat(6 - item.score).trim()}</span></>}</span><span className="sr-only">{heartsSr(item.score)}</span></div>
+</div>
+))}
+</div>
+</div>
+<div className="learning-box panel">
+<h3>{copy.education.coursesTitle}</h3>
+<ul className="course-list">
+{copy.education.courses.map((course) => (
+<li key={course.title}><strong>{course.title}</strong><span>{course.meta}</span></li>
+))}
+</ul>
+</div>
+</div>
 </section>
 <section aria-labelledby="experience-title" className="section" id="experience">
 <div className="section-heading">
@@ -400,59 +437,7 @@ export function HomeSections() {
 {copy.projects.items.map((item) => (
 <Link className="project-card" href={`/projects/${item.slug}`} key={item.slug}><span className="project-number">{item.number}</span><span className="project-type">{item.type}</span><h3>{item.title}</h3><p>{item.desc}</p><div className="project-tags">{item.tags.map((tag) => <span key={tag}>{tag}</span>)}</div></Link>
 ))}
-</div></section><section aria-labelledby="languages-title" className="section" id="languages">
-<div className="section-heading">
-<div>
-<span className="section-kicker">{copy.languages.kicker}</span>
-<h2 id="languages-title">{copy.languages.title}</h2>
-</div>
-<p>{copy.languages.sub}</p>
-</div>
-<div className="language-grid">
-{copy.languages.items.map((item) => (
-<article className="language-card" key={item.name}>
-<div className="language-topline"><h3>{item.name}</h3><span aria-hidden="true" className="language-mark">{item.mark}</span></div>
-<div aria-label={heartsAria(item.name, item.score)} className="hearts"><span aria-hidden="true">{"♥ ".repeat(item.score).trim()}{item.score < 6 && <><span> </span><span className="heart-empty">{"♡ ".repeat(6 - item.score).trim()}</span></>}</span><span className="sr-only">{heartsSr(item.score)}</span></div>
-</article>
-))}
-</div>
-</section>
-<section aria-labelledby="certification-title" className="section" id="Certification">
-<div className="section-heading">
-<div>
-<span className="section-kicker">{copy.certification.kicker}</span>
-<h2 id="certification-title">{copy.certification.title}</h2>
-</div>
-<p>{copy.certification.sub}</p>
-</div>
-<div className="certification-panel panel">
-<div className="certification-intro">
-<div className="certification-copy">
-<svg aria-hidden="true" className="certification-medal" focusable="false" viewBox="0 0 64 64">
-<path d="M18 36 12 58l17-9 12 10 5-25" fill="#f3a6bd" stroke="#30253a" strokeLinejoin="round" strokeWidth="3"></path>
-<circle cx="32" cy="26" fill="#f7df86" r="20" stroke="#30253a" strokeWidth="3"></circle>
-<circle cx="32" cy="26" fill="#fff6d7" r="15" stroke="#30253a" strokeWidth="2"></circle>
-<path d="m32 14 3.5 7 8 1-5.8 5.5 1.5 8-7.2-3.8-7.2 3.8 1.5-8-5.8-5.5 8-1z" fill="#c95883" stroke="#30253a" strokeLinejoin="round" strokeWidth="2"></path>
-</svg>
-<div>
-<h3>{copy.certification.introTitle}</h3>
-<p>{copy.certification.introSub}</p>
-</div>
-</div>
-<Link className="certificate-link" href="#certificate-list">{copy.certification.link} <span aria-hidden="true">↓</span></Link>
-</div>
-<div className="certificate-grid" id="certificate-list">
-{copy.certification.items.map((item) => (
-<article className="certificate-card" key={item.title}>
-<h3>{item.title}</h3>
-<div className="certificate-meta"><span>{item.date}</span><span>{item.duration}</span></div>
-<span className="certificate-skill">{copy.certification.topSkills} {item.skills}</span>
-</article>
-))}
-</div>
-</div>
-</section>
-<section aria-labelledby="skills-title" className="section" id="skills">
+</div></section><section aria-labelledby="skills-title" className="section" id="skills">
 <div className="section-heading">
 <div>
 <span className="section-kicker">{copy.skills.kicker}</span>

@@ -9,7 +9,7 @@ const COPY = {
   en: {
     backTop: "Z.Sarra, back to top",
     navAria: "Primary navigation",
-    nav: ["Education", "Projects", "Experience", "Languages", "Certification", "Skills", "Interest", "Contact"],
+    nav: ["Education & Learning", "Experience", "Projects", "Skills", "Interest", "Contact"],
     themeLight: "Switch to light theme",
     themeDark: "Switch to dark theme",
     themeTitle: "Switch theme",
@@ -20,7 +20,7 @@ const COPY = {
   fr: {
     backTop: "Z.Sarra, retour en haut",
     navAria: "Navigation principale",
-    nav: ["Éducation", "Projets", "Expérience", "Langues", "Certification", "Compétences", "Intérêts", "Contact"],
+    nav: ["Éducation & Apprentissage", "Expérience", "Projets", "Compétences", "Intérêts", "Contact"],
     themeLight: "Passer au thème clair",
     themeDark: "Passer au thème sombre",
     themeTitle: "Changer de thème",
@@ -35,10 +35,8 @@ export function SiteHeader({ base = "" }: { base?: string }) {
   const copy = COPY[lang];
   const links = [
     `${base}#education`,
-    `${base}#projects`,
     `${base}#experience`,
-    `${base}#languages`,
-    `${base}#Certification`,
+    `${base}#projects`,
     `${base}#skills`,
     `${base}#interest`,
   ];
@@ -108,13 +106,8 @@ export function SiteHeader({ base = "" }: { base?: string }) {
 <span>Z.Sarra</span>
 </Link>
 <nav aria-label={copy.navAria} className="nav-links" id="primary-nav">
-<Link href={links[0]}>{copy.nav[0]}</Link><Link href={links[1]}>{copy.nav[1]}</Link>
-<Link href={links[2]}>{copy.nav[2]}</Link>
-<Link href={links[3]}>{copy.nav[3]}</Link>
-<Link href={links[4]}>{copy.nav[4]}</Link>
-<Link href={links[5]}>{copy.nav[5]}</Link>
-<Link href={links[6]}>{copy.nav[6]}</Link>
-<Link className="nav-contact" href={`${base}#foot`}>{copy.nav[7]}</Link>
+{links.map((href, i) => <Link href={href} key={href}>{copy.nav[i]}</Link>)}
+<Link className="nav-contact" href={`${base}#foot`}>{copy.nav[5]}</Link>
 </nav>
 <div className="nav-actions">
 <button aria-label={copy.langAria} className="lang-toggle" id="lang-toggle" onClick={toggleLang} title={copy.langAria} type="button"><span className={lang === "fr" ? "is-active" : ""}>FR</span><span aria-hidden="true">/</span><span className={lang === "en" ? "is-active" : ""}>ENG</span></button>
