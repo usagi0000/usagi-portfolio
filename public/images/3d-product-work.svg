@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-labelledby="title desc">
+  <title id="title">3D product modeling and rendering work</title>
+  <desc id="desc">Pastel 3D product render with a cosmetic bottle, box and sphere on a studio pedestal.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8e7ef"/>
+      <stop offset=".55" stop-color="#f1e9f8"/>
+      <stop offset="1" stop-color="#e6eef2"/>
+    </linearGradient>
+    <linearGradient id="bottle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdf9"/>
+      <stop offset=".55" stop-color="#f6dfe9"/>
+      <stop offset="1" stop-color="#d9c2ec"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7df86"/>
+      <stop offset="1" stop-color="#e5b94d"/>
+    </linearGradient>
+    <linearGradient id="box-front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2bfd2"/>
+      <stop offset="1" stop-color="#e39bb8"/>
+    </linearGradient>
+    <linearGradient id="box-side" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d988ab"/>
+      <stop offset="1" stop-color="#c8769d"/>
+    </linearGradient>
+    <radialGradient id="sphere" cx=".35" cy=".28" r=".8">
+      <stop offset="0" stop-color="#fffdf9"/>
+      <stop offset=".35" stop-color="#c9e9de"/>
+      <stop offset="1" stop-color="#80bfae"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#5d4767" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#5d4767" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pedestal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fffaf4"/>
+      <stop offset=".55" stop-color="#fffefa"/>
+      <stop offset="1" stop-color="#eadff0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="1020" cy="120" r="180" fill="#f3d4e0" opacity=".55"/>
+  <circle cx="140" cy="610" r="210" fill="#d9cdf0" opacity=".5"/>
+  <circle cx="970" cy="610" r="120" fill="#c9e9de" opacity=".65"/>
+  <ellipse cx="600" cy="625" rx="370" ry="58" fill="url(#shadow)"/>
+  <path d="M360 530h480l58 70H302Z" fill="url(#pedestal)" stroke="#30253a" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M302 600h596v44H302Z" fill="#eadff0" stroke="#30253a" stroke-width="5" stroke-linejoin="round"/>
+  <ellipse cx="600" cy="600" rx="298" ry="34" fill="#fffefa" opacity=".6"/>
+
+  <g stroke="#30253a" stroke-width="5" stroke-linejoin="round">
+    <path d="M685 440l115-42v150l-115 42Z" fill="url(#box-side)"/>
+    <path d="M545 398l140 42v150l-140 42Z" fill="url(#box-front)"/>
+    <path d="M545 398l115-42 140 42-115 42Z" fill="#f9dbe7"/>
+    <path d="M545 398l140 42 115-42" fill="none" stroke-width="4"/>
+    <path d="M617 462v112" stroke="#fffefa" stroke-width="4" opacity=".7"/>
+    <circle cx="606" cy="500" r="24" fill="#fffefa" stroke-width="4"/>
+    <path d="M596 500h20m-10-10v20" stroke="#c8769d" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <g stroke="#30253a" stroke-width="5" stroke-linejoin="round">
+    <path d="M390 330h118l12 150H378Z" fill="url(#bottle)"/>
+    <path d="M390 330h118l-5 34H385Z" fill="#fffefa" opacity=".65"/>
+    <rect x="418" y="262" width="62" height="68" rx="12" fill="url(#cap)"/>
+    <path d="M436 262v-30h26v30" fill="#f7df86"/>
+    <rect x="408" y="382" width="82" height="58" rx="13" fill="#fffefa" stroke-width="3.5"/>
+    <path d="M425 401h48m-48 14h35" stroke="#b16c8e" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <g stroke="#30253a" stroke-width="5">
+    <circle cx="760" cy="348" r="78" fill="url(#sphere)"/>
+    <path d="M711 300c18 16 48 20 77 10" fill="none" stroke="#fffefa" stroke-width="7" stroke-linecap="round" opacity=".75"/>
+  </g>
+
+  <g fill="#fffefa" opacity=".85">
+    <path d="m210 180 8 19 19 8-19 8-8 19-8-19-19-8 19-8Z"/>
+    <path d="m1000 250 6 14 14 6-14 6-6 14-6-14-14-6 14-6Z"/>
+    <circle cx="290" cy="210" r="7"/>
+  </g>
+</svg>

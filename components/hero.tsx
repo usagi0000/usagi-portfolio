@@ -11,8 +11,6 @@ const COPY = {
     role: "Creative developer, designer",
     roleTags: "AI · Web · UI/UX · Art · 3D",
     location: "Oran,Algeria 31000",
-    explore: "Explore my portfolio",
-    downloadCv: "Download CV",
     contact: "Contact me !",
     artTitle: "A smiling computer with a little cat, flowers, and creative tools",
     petFlower: "Pet the flower five times to open Hanamori garden mini-game",
@@ -25,8 +23,6 @@ const COPY = {
     role: "Développeuse créative, designer",
     roleTags: "IA · Web · UI/UX · Art · 3D",
     location: "Oran, Algérie 31000",
-    explore: "Explorer mon portfolio",
-    downloadCv: "Télécharger le CV",
     contact: "Me contacter !",
     artTitle: "Un ordinateur souriant avec un petit chat, des fleurs et des outils créatifs",
     petFlower: "Caresse la fleur cinq fois pour ouvrir le mini-jeu du jardin Hanamori",
@@ -46,8 +42,6 @@ export function Hero() {
 <p className="hero-role">{copy.role}<br />{copy.roleTags}</p>
 <p className="hero-location"><span aria-hidden="true">⌖</span> {copy.location}</p>
 <div className="hero-buttons">
-<Link className="button" href="#education">{copy.explore} <span aria-hidden="true">↓</span></Link>
-<a className="button button-soft" download href="/Sarra_Zradni_CV.pdf">{copy.downloadCv} <span aria-hidden="true">↓</span></a>
 <Link className="button button-soft" href="#foot">{copy.contact} <span aria-hidden="true">↗</span></Link>
 </div>
 </div>
