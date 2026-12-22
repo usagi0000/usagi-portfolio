@@ -7,11 +7,12 @@ import { useLanguage } from "@/components/language-provider";
 const COPY = {
   en: {
     eyebrow: "Portfolio · Oran, Algeria",
-    hello: "Hi i'm",
-    role: "Creative developer, designer",
-    roleTags: "AI · Web · UI/UX · Art · 3D",
-    location: "Oran,Algeria 31000",
-    contact: "Contact me !",
+    hello: "Hi, I'm",
+    role: "Creative Developer & Multidisciplinary Designer",
+    intro: "I combine technology and creativity to build thoughtful digital experiences — from web applications and interfaces to illustration and 3D visuals.",
+    tags: ["Web & AI", "UI/UX", "Illustration", "3D Design"],
+    explore: "Explore my work",
+    contact: "Contact me",
     artTitle: "A smiling computer with a little cat, flowers, and creative tools",
     petFlower: "Pet the flower five times to open Hanamori garden mini-game",
     petCat: "Pet the cat five times to open Neko Tabi mini-game",
@@ -20,10 +21,11 @@ const COPY = {
   fr: {
     eyebrow: "Portfolio · Oran, Algérie",
     hello: "Salut, je suis",
-    role: "Développeuse créative, designer",
-    roleTags: "IA · Web · UI/UX · Art · 3D",
-    location: "Oran, Algérie 31000",
-    contact: "Me contacter !",
+    role: "Développeuse créative & designer multidisciplinaire",
+    intro: "Je combine technologie et créativité pour créer des expériences numériques réfléchies — des applications web et interfaces à l’illustration et aux visuels 3D.",
+    tags: ["Web & IA", "UI/UX", "Illustration", "Design 3D"],
+    explore: "Découvrir mon travail",
+    contact: "Me contacter",
     artTitle: "Un ordinateur souriant avec un petit chat, des fleurs et des outils créatifs",
     petFlower: "Caresse la fleur cinq fois pour ouvrir le mini-jeu du jardin Hanamori",
     petCat: "Caresse le chat cinq fois pour ouvrir le mini-jeu Neko Tabi",
@@ -37,12 +39,14 @@ export function Hero() {
   return (
 <section aria-labelledby="hero-title" className="hero">
 <div className="hero-copy">
-<p className="eyebrow">{copy.eyebrow}</p>
-<h1 id="hero-title">{copy.hello} <span className="name">Sarra,</span></h1>
-<p className="hero-role">{copy.role}<br />{copy.roleTags}</p>
-<p className="hero-location"><span aria-hidden="true">⌖</span> {copy.location}</p>
+<p className="eyebrow"><span aria-hidden="true" className="eyebrow-star">✦</span><span>{copy.eyebrow}</span></p>
+<h1 id="hero-title">{copy.hello} <span className="name">Sarra</span> <span aria-hidden="true" className="hero-bloom">✿</span></h1>
+<p className="hero-role">{copy.role}</p>
+<p className="hero-intro">{copy.intro}</p>
+<div className="hero-tags">{copy.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
 <div className="hero-buttons">
-<Link className="button button-soft" href="#foot">{copy.contact} <span aria-hidden="true">↗</span></Link>
+<Link className="button button-pink" href="#projects">{copy.explore} <span aria-hidden="true">↗</span></Link>
+<Link className="button button-soft" href="#foot">{copy.contact}</Link>
 </div>
 </div>
 <div className="hero-art-wrap">

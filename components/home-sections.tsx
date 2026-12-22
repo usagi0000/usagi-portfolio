@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { useState } from "react";
 
 import { useLanguage } from "@/components/language-provider";
 import { GAME_PROJECTS } from "@/lib/project-data";
@@ -20,9 +21,9 @@ const COPY = {
       ],
     },
     education: {
-      kicker: "01 · Learning path",
-      title: "Education & Learning",
-      sub: "Education and study dates",
+      kicker: "02 · Learning path",
+      title: "Education",
+      sub: "Academic background and study dates",
       languagesTitle: "Languages",
       coursesTitle: "Selected Courses",
       courses: [
@@ -35,12 +36,12 @@ const COPY = {
         { title: "Introduction to Graphic Design: Concepts", meta: "LinkedIn · 2023" },
       ],
       items: [
-        { date: "Sep 2021 - Jul 2023", school: "University of Sciences and Techniques of Oran _ Mohamed Boudiaf (USTO-MB)", degree: "Master, Artificial Intelligence — With Honors" },
-        { date: "Sep 2018 - Jul 2021", school: "University of Sciences and Techniques of Oran _ Mohamed Boudiaf (USTO-MB)", degree: "Licence, Computer Science" },
+        { date: "2021–2023", school: "USTO-MB", degree: "Master’s in Artificial Intelligence", honors: "With Honors" },
+        { date: "2018–2021", school: "USTO-MB", degree: "Licence in Computer Science", honors: "" },
       ],
     },
     experience: {
-      kicker: "02 · Work & projects",
+      kicker: "01 · Work & projects",
       title: "Work Experience",
       sub: "Creative, web, product, and app development experience",
       items: [
@@ -53,16 +54,6 @@ const COPY = {
             "Applied a combination of visual design and front-end development skills to create a polished digital experience.",
           ],
           link: { href: "https://kika-maison.netlify.app/", label: "Visit kika-maison.netlify.app ↗" },
-        },
-        {
-          type: "Independent project",
-          title: "Adam — Baby Tracking App",
-          role: "UI/UX Designer · Visual Designer · App Concept & Development",
-          bullets: [
-            "Designed a baby-care tracking app covering sleep, feeding, diapers, bath and care, health, vaccinations, growth, milestones, calendar, history, and insights.",
-            "Created custom UI icons, baby mascot illustrations, awake/asleep artwork, and other visual elements.",
-            "Designed the interface and interaction system with a cute, soft pastel visual direction focused on quick everyday tracking.",
-          ],
         },
         {
           type: "April 2024 – May 2025",
@@ -83,14 +74,14 @@ const COPY = {
       visitLive: "Visit live website ↗",
       viewProject: "View project ↗",
       items: [
-        { slug: "pedaludique-storefront", number: "01", type: "Web · Shopify · Front-end", title: "Pédaludique Storefront", desc: "A custom Shopify storefront using Dawn, Liquid, metafields, responsive styling, and tailored visual details.", tags: ["Shopify", "Liquid", "Front-end"] },
-        { slug: "duo-alphabet", number: "02", type: "Product · Illustration · Packaging", title: "Duo Alphabet", desc: "An educational puzzle project for Pédaludique, from visual direction and packaging to supporting illustrations.", tags: ["Product Design", "Packaging", "Illustration"] },
-        { slug: "busy-book", number: "03", type: "Illustration · Educational Product", title: "Busy Book en français", desc: "A French educational busy book where I created the illustrations and visual assets for the learning activities.", tags: ["Illustration", "Educational Design", "Visual Assets"] },
+        { slug: "spoonful", number: "01", type: "Web · Next.js · Recipes", title: "Spoonful", desc: "A recipe-sharing website bringing together recipes from TikTok, other creators, and my own kitchen — with search, categories, and clear creator credits.", tags: ["Next.js", "Web Design", "Content"] },
+        { slug: "kika-maison", number: "02", type: "Web · E-commerce · Front-end", title: "Kika Maison", desc: "An e-commerce storefront for a bedding and home-textile business — product catalogue, shopping experience and WhatsApp ordering.", tags: ["Web Design", "E-commerce", "Next.js"] },
+        { slug: "usagi", number: "03", type: "Web · Creative Portfolio", title: "Usagi", desc: "My personal creative space combining web design, digital art, illustration, 3D experiments, and playful visual identity.", tags: ["Web Design", "Art Direction", "3D"] },
         { slug: "adam-app", number: "04", type: "App · UI/UX · Visual Design", title: "Adam — Baby Tracking App", desc: "A complete baby-care app concept designed around quick everyday tracking and a friendly visual system.", tags: ["UI/UX", "Product Design", "Icon System"] },
-        { slug: "usagi", number: "05", type: "Web · Creative Portfolio", title: "Usagi", desc: "My personal creative space combining web design, digital art, illustration, 3D experiments, and playful visual identity.", tags: ["Web Design", "Art Direction", "3D"] },
-        { slug: "3d-product-work", number: "06", type: "3D · Product Visualization", title: "3D Product Work", desc: "3D models and rendered visuals created with Blender to turn product concepts into polished presentation assets.", tags: ["Blender", "3D Modeling", "Rendering"] },
-        { slug: "kika-maison", number: "07", type: "Web · E-commerce · Front-end", title: "Kika Maison", desc: "An e-commerce storefront for a bedding and home-textile business — product catalogue, shopping experience and WhatsApp ordering.", tags: ["Web Design", "E-commerce", "Next.js"] },
-        { slug: "spoonful", number: "08", type: "Web · Next.js · Recipes", title: "Spoonful", desc: "A recipe-sharing website bringing together recipes from TikTok, other creators, and my own kitchen — with search, categories, and clear creator credits.", tags: ["Next.js", "Web Design", "Content"] },
+        { slug: "busy-book", number: "05", type: "Illustration · Educational Product", title: "Busy Book en français", desc: "A French educational busy book where I created the illustrations and visual assets for the learning activities.", tags: ["Illustration", "Educational Design", "Visual Assets"] },
+        { slug: "duo-alphabet", number: "06", type: "Product · Illustration · Packaging", title: "Duo Alphabet", desc: "An educational puzzle project for Pédaludique, from visual direction and packaging to supporting illustrations.", tags: ["Product Design", "Packaging", "Illustration"] },
+        { slug: "3d-product-work", number: "07", type: "3D · Product Visualization", title: "3D Product Work", desc: "3D models and rendered visuals created with Blender to turn product concepts into polished presentation assets.", tags: ["Blender", "3D Modeling", "Rendering"] },
+        { slug: "pedaludique-storefront", number: "08", type: "Web · Shopify · Front-end", title: "Pédaludique Storefront", desc: "A custom Shopify storefront using Dawn, Liquid, metafields, responsive styling, and tailored visual details.", tags: ["Shopify", "Liquid", "Front-end"] },
       ],
     },
     languages: {
@@ -131,7 +122,6 @@ const COPY = {
       kicker: "05 · Contact",
       title: "Contact Me !",
       sub: "Let’s create something together — reach out any time.",
-      location: "Oran,Algeria 31000",
       downloadCv: "Download CV",
       socialAria: "Social links",
     },
@@ -148,9 +138,9 @@ const COPY = {
       ],
     },
     education: {
-      kicker: "01 · Parcours d’apprentissage",
-      title: "Éducation & Apprentissage",
-      sub: "Études et dates de formation",
+      kicker: "02 · Parcours d’apprentissage",
+      title: "Éducation",
+      sub: "Parcours académique et dates d’études",
       languagesTitle: "Langues",
       coursesTitle: "Cours sélectionnés",
       courses: [
@@ -163,12 +153,12 @@ const COPY = {
         { title: "Introduction to Graphic Design: Concepts", meta: "LinkedIn · 2023" },
       ],
       items: [
-        { date: "Sep 2021 - Juil 2023", school: "University of Sciences and Techniques of Oran _ Mohamed Boudiaf (USTO-MB)", degree: "Master, Intelligence Artificielle — Avec Mention" },
-        { date: "Sep 2018 - Juil 2021", school: "University of Sciences and Techniques of Oran _ Mohamed Boudiaf (USTO-MB)", degree: "Licence, Informatique" },
+        { date: "2021–2023", school: "USTO-MB", degree: "Master en Intelligence Artificielle", honors: "Avec Mention" },
+        { date: "2018–2021", school: "USTO-MB", degree: "Licence en Informatique", honors: "" },
       ],
     },
     experience: {
-      kicker: "02 · Travail & projets",
+      kicker: "01 · Travail & projets",
       title: "Expérience Professionnelle",
       sub: "Expérience créative, web, produit et développement d’applications",
       items: [
@@ -181,16 +171,6 @@ const COPY = {
             "J’ai combiné compétences en design visuel et développement front-end pour créer une expérience numérique soignée.",
           ],
           link: { href: "https://kika-maison.netlify.app/", label: "Visiter kika-maison.netlify.app ↗" },
-        },
-        {
-          type: "Projet indépendant",
-          title: "Adam — Application de Suivi Bébé",
-          role: "Designer UI/UX · Designer Visuelle · Concept & Développement d’Application",
-          bullets: [
-            "J’ai conçu une application de suivi bébé couvrant le sommeil, l’alimentation, les couches, le bain et les soins, la santé, les vaccins, la croissance, les étapes clés, le calendrier, l’historique et les statistiques.",
-            "J’ai créé des icônes UI personnalisées, des illustrations de mascotte bébé, des visuels éveillé/endormi et d’autres éléments graphiques.",
-            "J’ai conçu l’interface et le système d’interaction avec une direction visuelle douce et pastel, axée sur un suivi quotidien rapide.",
-          ],
         },
         {
           type: "Avril 2024 – Mai 2025",
@@ -211,14 +191,14 @@ const COPY = {
       visitLive: "Voir le site ↗",
       viewProject: "Voir le projet ↗",
       items: [
-        { slug: "pedaludique-storefront", number: "01", type: "Web · Shopify · Front-end", title: "Boutique Pédaludique", desc: "Une boutique Shopify sur mesure utilisant Dawn, Liquid, les metafields, un style responsive et des détails visuels personnalisés.", tags: ["Shopify", "Liquid", "Front-end"] },
-        { slug: "duo-alphabet", number: "02", type: "Produit · Illustration · Packaging", title: "Duo Alphabet", desc: "Un projet de puzzle éducatif pour Pédaludique, de la direction visuelle et du packaging aux illustrations d’accompagnement.", tags: ["Design Produit", "Packaging", "Illustration"] },
-        { slug: "busy-book", number: "03", type: "Illustration · Produit Éducatif", title: "Busy Book en français", desc: "Un livre d’activités éducatif en français dans lequel j’ai créé les illustrations et les éléments visuels des activités d’apprentissage.", tags: ["Illustration", "Design Éducatif", "Éléments Visuels"] },
+        { slug: "spoonful", number: "01", type: "Web · Next.js · Recettes", title: "Spoonful", desc: "Un site de partage de recettes réunissant des recettes de TikTok, d’autres créateurs et de ma propre cuisine — avec recherche, catégories et crédits créateurs clairs.", tags: ["Next.js", "Design Web", "Contenu"] },
+        { slug: "kika-maison", number: "02", type: "Web · E-commerce · Front-end", title: "Kika Maison", desc: "Une boutique e-commerce pour une entreprise de linge de lit et textiles maison — catalogue produit, expérience d’achat et commande WhatsApp.", tags: ["Design Web", "E-commerce", "Next.js"] },
+        { slug: "usagi", number: "03", type: "Web · Portfolio Créatif", title: "Usagi", desc: "Mon espace créatif personnel mêlant design web, art numérique, illustration, expérimentations 3D et identité visuelle ludique.", tags: ["Design Web", "Direction Artistique", "3D"] },
         { slug: "adam-app", number: "04", type: "Application · UI/UX · Design Visuel", title: "Adam — Application de Suivi Bébé", desc: "Un concept complet d’application de suivi bébé pensé pour un suivi quotidien rapide et un système visuel chaleureux.", tags: ["UI/UX", "Design Produit", "Système d’Icônes"] },
-        { slug: "usagi", number: "05", type: "Web · Portfolio Créatif", title: "Usagi", desc: "Mon espace créatif personnel mêlant design web, art numérique, illustration, expérimentations 3D et identité visuelle ludique.", tags: ["Design Web", "Direction Artistique", "3D"] },
-        { slug: "3d-product-work", number: "06", type: "3D · Visualisation Produit", title: "Travaux 3D produit", desc: "Modèles 3D et visuels rendus créés avec Blender pour transformer des concepts produit en assets de présentation soignés.", tags: ["Blender", "Modélisation 3D", "Rendu"] },
-        { slug: "kika-maison", number: "07", type: "Web · E-commerce · Front-end", title: "Kika Maison", desc: "Une boutique e-commerce pour une entreprise de linge de lit et textiles maison — catalogue produit, expérience d’achat et commande WhatsApp.", tags: ["Design Web", "E-commerce", "Next.js"] },
-        { slug: "spoonful", number: "08", type: "Web · Next.js · Recettes", title: "Spoonful", desc: "Un site de partage de recettes réunissant des recettes de TikTok, d’autres créateurs et de ma propre cuisine — avec recherche, catégories et crédits créateurs clairs.", tags: ["Next.js", "Design Web", "Contenu"] },
+        { slug: "busy-book", number: "05", type: "Illustration · Produit Éducatif", title: "Busy Book en français", desc: "Un livre d’activités éducatif en français dans lequel j’ai créé les illustrations et les éléments visuels des activités d’apprentissage.", tags: ["Illustration", "Design Éducatif", "Éléments Visuels"] },
+        { slug: "duo-alphabet", number: "06", type: "Produit · Illustration · Packaging", title: "Duo Alphabet", desc: "Un projet de puzzle éducatif pour Pédaludique, de la direction visuelle et du packaging aux illustrations d’accompagnement.", tags: ["Design Produit", "Packaging", "Illustration"] },
+        { slug: "3d-product-work", number: "07", type: "3D · Visualisation Produit", title: "Travaux 3D produit", desc: "Modèles 3D et visuels rendus créés avec Blender pour transformer des concepts produit en assets de présentation soignés.", tags: ["Blender", "Modélisation 3D", "Rendu"] },
+        { slug: "pedaludique-storefront", number: "08", type: "Web · Shopify · Front-end", title: "Boutique Pédaludique", desc: "Une boutique Shopify sur mesure utilisant Dawn, Liquid, les metafields, un style responsive et des détails visuels personnalisés.", tags: ["Shopify", "Liquid", "Front-end"] },
       ],
     },
     languages: {
@@ -259,7 +239,6 @@ const COPY = {
       kicker: "05 · Contact",
       title: "Contactez-Moi !",
       sub: "Créons quelque chose ensemble — écrivez-moi quand vous voulez.",
-      location: "Oran, Algérie 31000",
       downloadCv: "Télécharger le CV",
       socialAria: "Liens sociaux",
     },
@@ -276,6 +255,7 @@ const SKILL_FR: Record<string, string> = {
 export function HomeSections() {
   const { lang } = useLanguage();
   const copy = COPY[lang] as typeof COPY.en;
+  const [showCourses, setShowCourses] = useState(false);
   const projectBySlug = new Map(GAME_PROJECTS.map((project) => [project.slug, project]));
   const heartsAria = (name: string, score: number) =>
     lang === "fr" ? `${name} : ${score} cœurs sur 6` : `${name}: ${score} of 6 hearts`;
@@ -296,47 +276,6 @@ export function HomeSections() {
 {copy.about.paragraphs.map((paragraph, index) => (
 <p key={index} style={{ fontSize: index === 0 ? "1.12rem" : undefined, color: index === 0 ? undefined : "var(--muted)", lineHeight: "1.75", margin: index === copy.about.paragraphs.length - 1 ? "0" : "0 0 18px" }}>{paragraph}</p>
 ))}
-</div>
-</section>
-<section aria-labelledby="education-title" className="section" id="education">
-<div className="section-heading">
-<div>
-<span className="section-kicker">{copy.education.kicker}</span>
-<h2 id="education-title">{copy.education.title}</h2>
-</div>
-<p>{copy.education.sub}</p>
-</div>
-<div className="education-list">
-{copy.education.items.map((item) => (
-<article className="education-card panel" key={item.date}>
-<span className="date-badge">{item.date}</span>
-<div>
-<h3>{item.school}</h3>
-<ul><li>{item.degree}</li></ul>
-</div>
-</article>
-))}
-</div>
-<div className="learning-extras">
-<div className="learning-box panel">
-<h3>{copy.education.languagesTitle}</h3>
-<div className="language-list">
-{copy.languages.items.map((item) => (
-<div className="language-row" key={item.name}>
-<span className="language-name">{item.name}</span>
-<div aria-label={heartsAria(item.name, item.score)} className="hearts"><span aria-hidden="true">{"♥ ".repeat(item.score).trim()}{item.score < 6 && <><span> </span><span className="heart-empty">{"♡ ".repeat(6 - item.score).trim()}</span></>}</span><span className="sr-only">{heartsSr(item.score)}</span></div>
-</div>
-))}
-</div>
-</div>
-<div className="learning-box panel">
-<h3>{copy.education.coursesTitle}</h3>
-<ul className="course-list">
-{copy.education.courses.map((course) => (
-<li key={course.title}><strong>{course.title}</strong><span>{course.meta}</span></li>
-))}
-</ul>
-</div>
 </div>
 </section>
 <section aria-labelledby="experience-title" className="section" id="experience">
@@ -363,6 +302,49 @@ export function HomeSections() {
 </div>
 </article>
 ))}
+</div>
+</section>
+<section aria-labelledby="education-title" className="section" id="education">
+<div className="section-heading">
+<div>
+<span className="section-kicker">{copy.education.kicker}</span>
+<h2 id="education-title">{copy.education.title}</h2>
+</div>
+<p>{copy.education.sub}</p>
+</div>
+<div className="education-list panel">
+{copy.education.items.map((item) => (
+<article className="education-card" key={item.date}>
+<h3>{item.degree}</h3>
+<p className="education-meta">{item.school} · {item.date}{item.honors ? ` · ${item.honors}` : ""}</p>
+</article>
+))}
+</div>
+<div className="learning-extras">
+<div className="learning-box panel">
+<h3>{copy.education.languagesTitle}</h3>
+<div className="language-list">
+{copy.languages.items.map((item) => (
+<div className="language-row" key={item.name}>
+<span className="language-name">{item.name}</span>
+<div aria-label={heartsAria(item.name, item.score)} className="hearts"><span aria-hidden="true">{"♥ ".repeat(item.score).trim()}{item.score < 6 && <><span> </span><span className="heart-empty">{"♡ ".repeat(6 - item.score).trim()}</span></>}</span><span className="sr-only">{heartsSr(item.score)}</span></div>
+</div>
+))}
+</div>
+</div>
+<button aria-controls="selected-courses" aria-expanded={showCourses} className="button button-soft courses-toggle" onClick={() => setShowCourses((visible) => !visible)} type="button">
+{copy.education.coursesTitle} <span aria-hidden="true">{showCourses ? "−" : "+"}</span>
+</button>
+{showCourses && (
+<div className="learning-box panel" id="selected-courses">
+<h3>{copy.education.coursesTitle}</h3>
+<ul className="course-list">
+{copy.education.courses.map((course) => (
+<li key={course.title}><strong>{course.title}</strong><span>{course.meta}</span></li>
+))}
+</ul>
+</div>
+)}
 </div>
 </section>
 <section aria-labelledby="projects-title" className="section" id="projects">
@@ -411,9 +393,9 @@ return (
 <p>{copy.contact.sub}</p>
 </div>
 <div className="contact-card">
+<div className="contact-inner">
 <div className="contact-copy">
 <ul className="contact-details">
-<li><span aria-hidden="true" className="detail-icon">⌖</span><span>{copy.contact.location}</span></li>
 <li><span aria-hidden="true" className="detail-icon">↓</span><a download href="/Sarra_Zradni_CV.pdf">{copy.contact.downloadCv}</a></li>
 </ul>
 </div>
@@ -425,6 +407,7 @@ return (
 <a aria-label="Instagram" className="social-link social-logo-link" href="https://www.instagram.com/zradni_sarra/" rel="noreferrer" target="_blank" title="Instagram"><svg aria-hidden="true" className="social-icon" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" viewBox="0 0 24 24"><rect height="20" rx="5" width="20" x="2" y="2"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle></svg></a>
 <a aria-label="GitHub" className="social-link social-logo-link" href="https://github.com/usagi0000" rel="noreferrer" target="_blank" title="GitHub"><svg aria-hidden="true" className="social-icon" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.9.58.11.79-.25.79-.56v-2.17c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path></svg></a>
 <a aria-label="LinkedIn" className="social-link social-logo-link" href="https://www.linkedin.com/in/sarra-zradni-31195b283/" rel="noreferrer" target="_blank" title="LinkedIn"><svg aria-hidden="true" className="social-icon" fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.91 1.65-1.85 3.4-1.85 3.63 0 4.3 2.39 4.3 5.5v6.24zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"></path></svg></a>
+</div>
 </div>
 </div>
 </div>

@@ -13,8 +13,12 @@ export function SiteFooter({ base = "" }: { base?: string }) {
 
   return (
 <footer className="site-footer" id="down">
-<p>© Copyright 2026 Z.Sarra</p>
+<div className="footer-top">
 <a className="back-top" href={base ? `${base}#up` : "#up"} onClick={handleBackToTop}>{lang === "fr" ? "Retour en haut ↑" : "Back to top ↑"}</a>
+</div>
+<div className="footer-bottom">
+<p>© Copyright 2026 Z.Sarra</p>
+</div>
 </footer>
   );
 }

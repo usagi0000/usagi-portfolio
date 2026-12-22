@@ -9,7 +9,7 @@ const COPY = {
   en: {
     backTop: "Z.Sarra, back to top",
     navAria: "Primary navigation",
-    nav: ["Education & Learning", "Experience", "Projects", "Skills", "Contact"],
+    nav: ["Experience", "Education", "Projects", "Skills", "Contact"],
     themeLight: "Switch to light theme",
     themeDark: "Switch to dark theme",
     themeTitle: "Switch theme",
@@ -20,7 +20,7 @@ const COPY = {
   fr: {
     backTop: "Z.Sarra, retour en haut",
     navAria: "Navigation principale",
-    nav: ["Éducation & Apprentissage", "Expérience", "Projets", "Compétences", "Contact"],
+    nav: ["Expérience", "Éducation", "Projets", "Compétences", "Contact"],
     themeLight: "Passer au thème clair",
     themeDark: "Passer au thème sombre",
     themeTitle: "Changer de thème",
@@ -34,8 +34,8 @@ export function SiteHeader({ base = "" }: { base?: string }) {
   const { lang, toggleLang } = useLanguage();
   const copy = COPY[lang];
   const links = [
-    `${base}#education`,
     `${base}#experience`,
+    `${base}#education`,
     `${base}#projects`,
     `${base}#skills`,
   ];
@@ -79,10 +79,12 @@ export function SiteHeader({ base = "" }: { base?: string }) {
       );
       if (menuLabel) menuLabel.textContent = isOpen ? "\u2630" : "\u00D7";
       primaryNav?.classList.toggle("is-open", !isOpen);
+      document.body.classList.toggle("menu-open", !isOpen);
     };
     const onNavClick = (event: Event) => {
       if ((event.target as HTMLElement).closest("a")) {
         primaryNav?.classList.remove("is-open");
+        document.body.classList.remove("menu-open");
         menuButton?.setAttribute("aria-expanded", "false");
         menuButton?.setAttribute("aria-label", copy.menuOpen);
         if (menuLabel) menuLabel.textContent = "\u2630";
@@ -94,6 +96,7 @@ export function SiteHeader({ base = "" }: { base?: string }) {
       themeButton?.removeEventListener("click", onTheme);
       menuButton?.removeEventListener("click", onMenu);
       primaryNav?.removeEventListener("click", onNavClick);
+      document.body.classList.remove("menu-open");
     };
   }, [copy]);
 
