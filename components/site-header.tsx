@@ -9,7 +9,7 @@ const COPY = {
   en: {
     backTop: "Z.Sarra, back to top",
     navAria: "Primary navigation",
-    nav: ["Experience", "Education", "Projects", "Skills", "Contact"],
+    nav: ["Experience", "Education & Learning", "Projects", "Skills", "Contact"],
     themeLight: "Switch to light theme",
     themeDark: "Switch to dark theme",
     themeTitle: "Switch theme",
@@ -20,7 +20,7 @@ const COPY = {
   fr: {
     backTop: "Z.Sarra, retour en haut",
     navAria: "Navigation principale",
-    nav: ["Expérience", "Éducation", "Projets", "Compétences", "Contact"],
+    nav: ["Expérience", "Éducation & Apprentissage", "Projets", "Compétences", "Contact"],
     themeLight: "Passer au thème clair",
     themeDark: "Passer au thème sombre",
     themeTitle: "Changer de thème",

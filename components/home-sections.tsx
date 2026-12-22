@@ -22,8 +22,8 @@ const COPY = {
     },
     education: {
       kicker: "02 · Learning path",
-      title: "Education",
-      sub: "Academic background and study dates",
+      title: "Education & Learning",
+      sub: "Education and study dates",
       languagesTitle: "Languages",
       coursesTitle: "Selected Courses",
       courses: [
@@ -122,6 +122,7 @@ const COPY = {
       kicker: "05 · Contact",
       title: "Contact Me !",
       sub: "Let’s create something together — reach out any time.",
+      location: "Oran,Algeria 31000",
       downloadCv: "Download CV",
       socialAria: "Social links",
     },
@@ -139,8 +140,8 @@ const COPY = {
     },
     education: {
       kicker: "02 · Parcours d’apprentissage",
-      title: "Éducation",
-      sub: "Parcours académique et dates d’études",
+      title: "Éducation & Apprentissage",
+      sub: "Études et dates de formation",
       languagesTitle: "Langues",
       coursesTitle: "Cours sélectionnés",
       courses: [
@@ -239,6 +240,7 @@ const COPY = {
       kicker: "05 · Contact",
       title: "Contactez-Moi !",
       sub: "Créons quelque chose ensemble — écrivez-moi quand vous voulez.",
+      location: "Oran, Algérie 31000",
       downloadCv: "Télécharger le CV",
       socialAria: "Liens sociaux",
     },
@@ -312,15 +314,19 @@ export function HomeSections() {
 </div>
 <p>{copy.education.sub}</p>
 </div>
-<div className="education-list panel">
+<div className="education-list">
 {copy.education.items.map((item) => (
-<article className="education-card" key={item.date}>
+<article className="education-card panel" key={item.date}>
+<span className="date-badge">{item.date}</span>
+<div>
 <h3>{item.degree}</h3>
-<p className="education-meta">{item.school} · {item.date}{item.honors ? ` · ${item.honors}` : ""}</p>
+<ul><li>{item.school}{item.honors ? ` · ${item.honors}` : ""}</li></ul>
+</div>
 </article>
 ))}
 </div>
-<div className="learning-extras">
+<div className={`learning-extras${showCourses ? " has-courses" : ""}`}>
+<div className="learning-column">
 <div className="learning-box panel">
 <h3>{copy.education.languagesTitle}</h3>
 <div className="language-list">
@@ -335,8 +341,8 @@ export function HomeSections() {
 <button aria-controls="selected-courses" aria-expanded={showCourses} className="button button-soft courses-toggle" onClick={() => setShowCourses((visible) => !visible)} type="button">
 {copy.education.coursesTitle} <span aria-hidden="true">{showCourses ? "−" : "+"}</span>
 </button>
-{showCourses && (
-<div className="learning-box panel" id="selected-courses">
+</div>
+<div className="learning-box panel courses-box" id="selected-courses">
 <h3>{copy.education.coursesTitle}</h3>
 <ul className="course-list">
 {copy.education.courses.map((course) => (
@@ -344,7 +350,6 @@ export function HomeSections() {
 ))}
 </ul>
 </div>
-)}
 </div>
 </section>
 <section aria-labelledby="projects-title" className="section" id="projects">
@@ -396,6 +401,7 @@ return (
 <div className="contact-inner">
 <div className="contact-copy">
 <ul className="contact-details">
+<li className="contact-location"><span aria-hidden="true" className="detail-icon">⌖</span><span>{copy.contact.location}</span></li>
 <li><span aria-hidden="true" className="detail-icon">↓</span><a download href="/Sarra_Zradni_CV.pdf">{copy.contact.downloadCv}</a></li>
 </ul>
 </div>

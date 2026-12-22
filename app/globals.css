@@ -611,16 +611,43 @@
       box-shadow: var(--shadow);
     }
 
-    .education-list { display: grid; gap: 26px; padding: 26px 28px; }
+    .education-list { display: grid; gap: 16px; }
+
+    .education-card {
+      display: grid;
+      grid-template-columns: minmax(165px, .28fr) 1fr;
+      align-items: center;
+      gap: 25px;
+      padding: 24px 28px;
+      transform-style: preserve-3d;
+      transition: transform .28s ease, box-shadow .28s ease;
+    }
+
+    .education-card:hover { transform: perspective(850px) rotateX(2deg) rotateY(-2deg) translateY(-5px); box-shadow: 0 24px 48px rgba(62, 39, 73, .14); }
+
+    .date-badge {
+      display: inline-flex;
+      width: fit-content;
+      align-items: center;
+      padding: 10px 14px;
+      border: 1px solid color-mix(in srgb, var(--pink) 42%, var(--line));
+      border-radius: 14px;
+      background: color-mix(in srgb, var(--pink) 17%, var(--surface));
+      color: var(--ink);
+      font-size: .86rem;
+      font-weight: 800;
+      line-height: 1.35;
+    }
 
     .education-card h3 {
-      margin: 0 0 8px;
-      font-size: clamp(1.1rem, 1.5vw, 1.3rem);
-      line-height: 1.3;
+      margin: 0 0 7px;
+      font-size: 1.1rem;
+      line-height: 1.35;
       letter-spacing: -.025em;
     }
 
-    .education-meta { margin: 0; color: var(--muted); font-size: .88rem; line-height: 1.5; }
+    .education-card ul { margin: 0; padding-left: 19px; color: var(--muted); }
+    .education-card li + li { margin-top: 3px; }
 
 
     .experience-list { display: grid; gap: 16px; }
@@ -713,12 +740,15 @@
 
     .learning-extras {
       display: grid;
-      grid-template-columns: 1fr;
-      gap: 16px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
       margin-top: 24px;
+      align-items: start;
     }
 
-    .courses-toggle { justify-self: start; }
+    .learning-column { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+    .learning-column > .learning-box { width: 100%; }
+    .courses-toggle { display: none; justify-self: start; }
 
     .learning-box { padding: clamp(20px, 3vw, 28px); }
     .learning-box h3 { margin: 0 0 18px; font-size: 1.2rem; letter-spacing: -.03em; }
@@ -1204,8 +1234,15 @@
       .section { margin-bottom: 72px; scroll-margin-top: 86px; }
       .section-heading { align-items: flex-start; flex-direction: column; gap: 10px; margin-bottom: 20px; }
       .section-heading p { text-align: left; }
-      .education-list { gap: 22px; padding: 22px 20px; }
-      .learning-extras { grid-template-columns: 1fr; }
+      .education-list { gap: 22px; padding: 22px 20px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
+      .education-card { display: block; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
+      .education-card:hover { transform: none; box-shadow: none; }
+      .date-badge { display: none; }
+      .education-card ul { margin: 0; padding: 0; list-style: none; font-size: .88rem; line-height: 1.5; }
+      .learning-extras, .learning-extras.has-courses { grid-template-columns: 1fr; gap: 16px; }
+      .courses-toggle { display: inline-flex; }
+      .learning-extras .courses-box { display: none; }
+      .learning-extras.has-courses .courses-box { display: block; }
       .certificate-grid { grid-template-columns: 1fr; }
       .certification-intro { align-items: flex-start; flex-direction: column; }
       .contact-card { grid-template-columns: 1fr; border-radius: 27px; }
@@ -1396,4 +1433,20 @@
         opacity: .55;
         pointer-events: none;
       }
+    }
+
+    @media (min-width: 761px) {
+      .contact-card {
+        display: grid;
+        grid-template-columns: .85fr 1.15fr;
+        align-items: center;
+        gap: clamp(25px, 5vw, 64px);
+        text-align: left;
+      }
+
+      .contact-inner { display: contents; }
+    }
+
+    @media (max-width: 760px) {
+      .contact-location { display: none; }
     }
